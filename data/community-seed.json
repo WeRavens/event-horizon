@@ -1,0 +1,2730 @@
+[
+  {
+    "id": "ai-mission-1796350363832-jgu7",
+    "title": " hewan carnivora yang berbeda",
+    "hint": "Ciri-ciri hewan pemakan daging",
+    "theme": "general",
+    "lang": "id",
+    "source": "ai",
+    "isAiCustom": true,
+    "createdAt": 1796350363832,
+    "answers": [
+      {
+        "name": "Lion",
+        "aliases": [],
+        "score": 12,
+        "fact": "Lion (Panthera leo) is native to sub‑Saharan Africa and is known as the 'king of the jungle' due to its majestic mane and social pride structure."
+      },
+      {
+        "name": "Tiger",
+        "aliases": [],
+        "score": 15,
+        "fact": "Tiger (Panthera tigris) is the largest cat species, found across Asia, recognized by its distinctive orange coat with black stripes."
+      },
+      {
+        "name": "Cheetah",
+        "aliases": [],
+        "score": 18,
+        "fact": "Cheetah (Acinonyx jubatus) is the fastest land animal, capable of reaching speeds up to 120 km/h in short bursts."
+      },
+      {
+        "name": "Wolf",
+        "aliases": [],
+        "score": 36,
+        "fact": "Wolf (Canis lupus) is a highly social canid that lives in packs and is found across North America, Europe, and Asia."
+      },
+      {
+        "name": "Hyena",
+        "aliases": [],
+        "score": 42,
+        "fact": "Hyena (Crocuta crocuta) is a scavenging carnivore known for its powerful jaws and complex social hierarchies."
+      },
+      {
+        "name": "Polar Bear",
+        "aliases": [],
+        "score": 58,
+        "fact": "Polar bear (Ursus maritimus) is the largest land carnivore, adapted to Arctic environments with white fur and a thick blubber layer."
+      },
+      {
+        "name": "Komodo Dragon",
+        "aliases": [],
+        "score": 66,
+        "fact": "Komodo dragon (Varanus komodoensis) is the world's largest living lizard, capable of delivering a venomous bite that can cause blood loss."
+      },
+      {
+        "name": "Jaguar",
+        "aliases": [],
+        "score": 78,
+        "fact": "Jaguar (Panthera onca) is a powerful big cat native to the Americas, distinguished by its rosette-patterned coat and strong bite."
+      },
+      {
+        "name": "Leopard",
+        "aliases": [],
+        "score": 84,
+        "fact": "Leopard (Panthera pardus) is known for its spotted coat and adaptability to diverse habitats across Africa and Asia."
+      },
+      {
+        "name": "Fox",
+        "aliases": [],
+        "score": 89,
+        "fact": "Fox (Vulpes vulpes) is a small, omnivorous canid with a bushy tail, known for its cunning behavior and adaptability to urban environments."
+      },
+      {
+        "name": "Coyote",
+        "aliases": [],
+        "score": 95,
+        "fact": "Coyote (Canis latrans) is a versatile predator that thrives in North America, often adapting to human‑altered landscapes."
+      },
+      {
+        "name": "Sea Lion",
+        "aliases": [],
+        "score": 99,
+        "fact": "Sea lion (Zalophus californianus) is a marine mammal that hunts fish and squid, known for its agile swimming and social colonies."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mwtfma6d-toh",
+    "theme": "sains",
+    "title": " Satelit Alami di Tata Surya",
+    "hint": "Coba tebak nama satelit alami berdasarkan fakta singkatnya",
+    "educationalNote": "Mengenal satelit alami membantu memahami dinamika gravitasi dan evolusi planet.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Bulan",
+        "score": 12,
+        "fact": "Bulan adalah satelit alami terbesar relatif terhadap ukuran planetnya."
+      },
+      {
+        "name": "Phobos",
+        "score": 20,
+        "fact": "Phobos adalah satelit terkecil Mars dan bergerak mendekati planetnya setiap tahun."
+      },
+      {
+        "name": "Europa",
+        "score": 28,
+        "fact": "Europa memiliki permukaan es tipis dengan kemungkinan lautan bawah permukaan."
+      },
+      {
+        "name": "Titan",
+        "score": 32,
+        "fact": "Titan memiliki atmosfer tebal dan hujan metana."
+      },
+      {
+        "name": "Ganymede",
+        "score": 36,
+        "fact": "Ganymede adalah satelit terbesar di Tata Surya dan lebih besar dari planet Merkurius."
+      },
+      {
+        "name": "Callisto",
+        "score": 48,
+        "fact": "Callisto memiliki permukaan yang sangat bertekstur akibat banyak kawah."
+      },
+      {
+        "name": "Enceladus",
+        "score": 56,
+        "fact": "Enceladus mengekspulsi geyser es yang menunjukkan aktivitas geologi."
+      },
+      {
+        "name": "Rhea",
+        "score": 62,
+        "fact": "Rhea memiliki cincin tipis dan permukaan yang dipenuhi kawah."
+      },
+      {
+        "name": "Io",
+        "score": 66,
+        "fact": "Io adalah satelit paling aktif secara vulkanik di Tata Surya."
+      },
+      {
+        "name": "Mimas",
+        "score": 74,
+        "fact": "Mimas dikenal dengan 'Craters of Doom' yang menyerupai wajah T-Rex."
+      },
+      {
+        "name": "Triton",
+        "score": 82,
+        "fact": "Triton bergerak berlawanan arah rotasi planetnya dan memiliki geyser nitrogen."
+      },
+      {
+        "name": "Dione",
+        "score": 86,
+        "fact": "Dione memiliki garis-garis es tipis yang membentuk pola seperti pita."
+      },
+      {
+        "name": "Charon",
+        "score": 90,
+        "fact": "Charon hampir setengah ukuran Pluto dan membentuk sistem biner."
+      },
+      {
+        "name": "Hyperion",
+        "score": 94,
+        "fact": "Hyperion memiliki bentuk tidak beraturan dan pori-pori besar."
+      },
+      {
+        "name": "Phoebe",
+        "score": 98,
+        "fact": "Phoebe adalah satelit luar Saturn yang berputar terbalik dan berasal dari luar sistem."
+      },
+      {
+        "name": "Iapetus",
+        "score": 99,
+        "fact": "Iapetus memiliki kontras warna ekstrem antara sisi terang dan gelap."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mwtfmbvk-j4f",
+    "theme": "sains",
+    "title": "Sebutkan nama planet, bulan, atau satelit alami yang sesuai fakta berikut",
+    "hint": "Coba tebak berdasarkan deskripsi singkat",
+    "educationalNote": "Pengetahuan tentang tata surya membantu kita memahami posisi dan karakteristik benda langit di sekitar Bumi.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Mars",
+        "score": 12,
+        "fact": "Planet keempat dari Matahari, dikenal dengan warna merah karena oksida besi di permukaannya."
+      },
+      {
+        "name": "Luna",
+        "score": 20,
+        "fact": "Bulan alami Bumi, satu-satunya satelit alami yang dapat dilihat dengan mata telanjang."
+      },
+      {
+        "name": "Venus",
+        "score": 28,
+        "fact": "Planet kedua dari Matahari, memiliki atmosfer tebal yang memerangkap panas."
+      },
+      {
+        "name": "Saturnus",
+        "score": 32,
+        "fact": "Planet terbesar kedua di tata surya, terkenal dengan cincin-cincinnya yang spektakuler."
+      },
+      {
+        "name": "Titan",
+        "score": 36,
+        "fact": "Bulan terbesar Saturnus, memiliki atmosfer tebal dan hujan metana."
+      },
+      {
+        "name": "Mercury",
+        "score": 44,
+        "fact": "Planet terdekat Matahari, tidak memiliki satelit alami."
+      },
+      {
+        "name": "Ganymede",
+        "score": 52,
+        "fact": "Bulan terbesar Jupiter, lebih besar dari planet Merkurius."
+      },
+      {
+        "name": "Uranus",
+        "score": 62,
+        "fact": "Planet ke tujuh, berputar miring hampir 90 derajat, sehingga kutubnya hampir menyentuh bidang orbit."
+      },
+      {
+        "name": "Callisto",
+        "score": 66,
+        "fact": "Bulan terbesar Jupiter, permukaannya dipenuhi krater akibat tabrakan komet."
+      },
+      {
+        "name": "Triton",
+        "score": 74,
+        "fact": "Bulan terbesar Neptunus, berputar berlawanan arah rotasi planet."
+      },
+      {
+        "name": "Europa",
+        "score": 82,
+        "fact": "Bulan Jupiter dengan permukaan es, diyakini memiliki lautan bawah es yang luas."
+      },
+      {
+        "name": "Pluto",
+        "score": 86,
+        "fact": "Berdasarkan definisi planet kerdil, Pluto memiliki orbit elips dan berada di Kuiper Belt."
+      },
+      {
+        "name": "Iapetus",
+        "score": 90,
+        "fact": "Bulan Saturnus dengan dua warna kontras, satu sisi terang dan satu sisi gelap."
+      },
+      {
+        "name": "Enceladus",
+        "score": 92,
+        "fact": "Bulan Saturnus yang mengekspulsi geyser air, menunjukkan potensi kehidupan di bawah es."
+      },
+      {
+        "name": "Phobos",
+        "score": 94,
+        "fact": "Bulan terkecil Mars, memiliki bentuk tidak rata dan bergerak cepat menuju Bumi."
+      },
+      {
+        "name": "Eris",
+        "score": 99,
+        "fact": "Planet kerdil di Kuiper Belt, lebih besar dari Pluto dan memiliki orbit sangat elips."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mwvecthp-kw6",
+    "theme": "sains",
+    "title": "Sebutkan batu permata atau mineral alam yang memiliki sifat unik?",
+    "hint": "Cari nama batu permata atau mineral yang menarik!",
+    "educationalNote": "Batu permata dan mineral alam memiliki keunikan yang mempesona dan berperan penting dalam ilmu sains.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Agate",
+        "score": 12,
+        "fact": "Agate adalah batu berlapis yang sering ditemukan dalam formasi batuan beku."
+      },
+      {
+        "name": "Malachite",
+        "score": 20,
+        "fact": "Malachite memiliki pola hijau segar dan sering digunakan sebagai perhiasan."
+      },
+      {
+        "name": "Quartz",
+        "score": 32,
+        "fact": "Quartz adalah mineral paling umum di kerak bumi dan sering dipakai dalam jam."
+      },
+      {
+        "name": "Selenite",
+        "score": 36,
+        "fact": "Selenite bersifat transparan dan dapat menampakkan bayangan seperti cermin."
+      },
+      {
+        "name": "Kyanite",
+        "score": 48,
+        "fact": "Kyanite hanya dapat dipotong dalam arah tertentu karena sifat kristalnya."
+      },
+      {
+        "name": "Labradorite",
+        "score": 62,
+        "fact": "Labradorite menampilkan efek warna 'labradorescence' ketika diputar."
+      },
+      {
+        "name": "Painite",
+        "score": 66,
+        "fact": "Painite ditemukan pertama kali di Myanmar dan hanya ada beberapa ribu gram."
+      },
+      {
+        "name": "Red Beryl",
+        "score": 78,
+        "fact": "Red Beryl, atau 'Beryl merah', lebih langka dari rubi."
+      },
+      {
+        "name": "Grandidierite",
+        "score": 86,
+        "fact": "Grandidierite hanya ditemukan di satu lokasi di Madagaskar."
+      },
+      {
+        "name": "Alexandrite",
+        "score": 90,
+        "fact": "Alexandrite berubah warna dari hijau ke merah tergantung cahaya."
+      },
+      {
+        "name": "Tanzanite",
+        "score": 94,
+        "fact": "Tanzanite ditemukan hanya di satu tambang di Tanzania sejak 1967."
+      },
+      {
+        "name": "Jeremejevite",
+        "score": 99,
+        "fact": "Jeremejevite adalah mineral langka yang biasanya berwarna kuning atau biru."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mwvedkqf-v1s",
+    "theme": "sains",
+    "title": "Sebutkan benda dan fenomena luar angkasa yang kamu ketahui!",
+    "hint": "Mulai dari yang dekat dengan Bumi hingga yang paling ekstrem.",
+    "educationalNote": "Luar angkasa berisi benda dan fenomena yang ukurannya sangat beragam, dari satelit alami hingga ledakan bintang.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Matahari",
+        "score": 15,
+        "fact": "Matahari adalah bintang terdekat dari Bumi dan menjadi pusat Tata Surya."
+      },
+      {
+        "name": "Bulan",
+        "score": 20,
+        "fact": "Bulan adalah satelit alami Bumi yang memantulkan cahaya Matahari."
+      },
+      {
+        "name": "Bintang",
+        "score": 28,
+        "fact": "Bintang adalah bola gas panas yang memancarkan cahaya sendiri."
+      },
+      {
+        "name": "Komet",
+        "score": 40,
+        "fact": "Komet adalah benda es dan debu yang mengorbit Matahari dan dapat memiliki ekor."
+      },
+      {
+        "name": "Asteroid",
+        "score": 48,
+        "fact": "Asteroid adalah batuan kecil sisa pembentukan Tata Surya yang mengorbit Matahari."
+      },
+      {
+        "name": "Nebula",
+        "score": 58,
+        "fact": "Nebula adalah awan gas dan debu antariksa tempat bintang dapat lahir."
+      },
+      {
+        "name": "Pulsar",
+        "score": 70,
+        "fact": "Pulsar adalah bintang neutron berputar cepat yang memancarkan denyut gelombang radio."
+      },
+      {
+        "name": "Lubang hitam",
+        "score": 78,
+        "fact": "Lubang hitam adalah wilayah dengan gravitasi sangat kuat sehingga cahaya pun tidak bisa lepas."
+      },
+      {
+        "name": "Quasar",
+        "score": 84,
+        "fact": "Quasar adalah inti galaksi aktif yang sangat terang karena gas panas di sekitar lubang hitam supermasif."
+      },
+      {
+        "name": "Magnetar",
+        "score": 91,
+        "fact": "Magnetar adalah bintang neutron dengan medan magnet luar biasa kuat."
+      },
+      {
+        "name": "Gelombang gravitasi",
+        "score": 95,
+        "fact": "Gelombang gravitasi adalah riak ruang-waktu yang merambat akibat peristiwa sangat energik."
+      },
+      {
+        "name": "Supernova",
+        "score": 98,
+        "fact": "Supernova adalah ledakan dahsyat di akhir kehidupan bintang bermassa besar."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mwveep1l-fqp",
+    "theme": "nusantara",
+    "title": "Sebutkan senjata tradisional Nusantara yang terkenal di berbagai pulau",
+    "hint": "Coba pikirkan senjata yang sering muncul dalam cerita rakyat dan upacara adat.",
+    "educationalNote": "Senjata tradisional Nusantara mencerminkan keanekaragaman budaya dan sejarah bangsa Indonesia.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Keris",
+        "score": 12,
+        "fact": "Senjata berbentuk pisau panjang dengan bilah melengkung khas Indonesia."
+      },
+      {
+        "name": "Tanjak",
+        "score": 20,
+        "fact": "Senjata tajam berbentuk tombak kecil yang digunakan oleh suku Dayak."
+      },
+      {
+        "name": "Sumpit",
+        "score": 28,
+        "fact": "Senjata jarak pendek berbentuk tongkat kecil dengan ujung tajam, populer di Jawa."
+      },
+      {
+        "name": "Guntung",
+        "score": 36,
+        "fact": "Senjata tajam berbentuk pisau pendek dengan bilah melengkung, sering dipakai oleh prajurit Melayu."
+      },
+      {
+        "name": "Sengat",
+        "score": 48,
+        "fact": "Senjata serupa tombak dengan bilah melengkung, digunakan oleh suku Batak."
+      },
+      {
+        "name": "Sundang",
+        "score": 60,
+        "fact": "Senjata tradisional Jawa berbentuk pisau panjang dengan bilah melengkung, sering dipakai dalam upacara."
+      },
+      {
+        "name": "Bajing",
+        "score": 66,
+        "fact": "Senjata kecil berbentuk tongkat dengan ujung tajam, digunakan di Sumatera."
+      },
+      {
+        "name": "Sungging",
+        "score": 78,
+        "fact": "Senjata tradisional Sunda berbentuk tombak kecil dengan bilah melengkung."
+      },
+      {
+        "name": "Pangkal",
+        "score": 84,
+        "fact": "Senjata tradisional Sunda berbentuk tongkat panjang dengan ujung tajam, digunakan dalam pertarungan."
+      },
+      {
+        "name": "Keris Kuning",
+        "score": 90,
+        "fact": "Keris berwarna kuning, dianggap memiliki kekuatan mistis dan sering dipakai dalam upacara."
+      },
+      {
+        "name": "Tanjak Kuningan",
+        "score": 94,
+        "fact": "Tanjak berwarna kuning, jarang ditemukan, dipercaya membawa keberuntungan."
+      },
+      {
+        "name": "Guntung Kuning",
+        "score": 98,
+        "fact": "Guntung berwarna kuning, dianggap memiliki kekuatan spiritual, digunakan dalam upacara adat."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mwver3gf-vz5",
+    "theme": "umum",
+    "title": "Sebutkan Istilah penting dalam fotografi dan film?",
+    "hint": "Coba pikirkan alat dan istilah yang sering muncul di studio atau saat memotret.",
+    "educationalNote": "Fotografi dan film memadukan seni serta ilmu untuk menangkap momen.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Lensa",
+        "score": 12,
+        "fact": "Lensa mengubah cahaya menjadi gambar di sensor kamera."
+      },
+      {
+        "name": "Tripod",
+        "score": 20,
+        "fact": "Tripod menstabilkan kamera agar foto tidak blur."
+      },
+      {
+        "name": "Flash",
+        "score": 30,
+        "fact": "Flash memberi cahaya tambahan saat foto di gelap."
+      },
+      {
+        "name": "ISO",
+        "score": 36,
+        "fact": "ISO mengukur seberapa sensitif sensor terhadap cahaya."
+      },
+      {
+        "name": "Aperture",
+        "score": 48,
+        "fact": "Aperture mengatur ukuran lubang lensa, mempengaruhi kedalaman bidang."
+      },
+      {
+        "name": "Shutter Speed",
+        "score": 60,
+        "fact": "Kecepatan shutter menentukan berapa lama sensor terbuka."
+      },
+      {
+        "name": "Bokeh",
+        "score": 66,
+        "fact": "Bokeh adalah efek blur latar belakang yang indah."
+      },
+      {
+        "name": "Depth of Field",
+        "score": 78,
+        "fact": "Depth of field menunjukkan area fokus yang tajam."
+      },
+      {
+        "name": "HDR",
+        "score": 84,
+        "fact": "HDR menggabungkan beberapa foto untuk detail tinggi."
+      },
+      {
+        "name": "Film Speed",
+        "score": 90,
+        "fact": "Film speed (ASA) menentukan sensitivitas film terhadap cahaya."
+      },
+      {
+        "name": "Negative",
+        "score": 94,
+        "fact": "Negative adalah gambar terbalik warna yang dicetak menjadi foto."
+      },
+      {
+        "name": "Exposure Triangle",
+        "score": 98,
+        "fact": "Exposure triangle terdiri dari aperture, shutter, ISO."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mwvera9c-6s2",
+    "theme": "sains",
+    "title": "Sebutkan Fakta menarik tentang partikel subatom dan hukum fisika terkenal",
+    "hint": "Coba pikirkan tentang atom, partikel, dan hukum dasar fisika",
+    "educationalNote": "Sains memegang kunci memahami alam semesta, mulai dari partikel terkecil hingga hukum terbesar.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Elektron",
+        "score": 15,
+        "fact": "Elektron adalah partikel bermuatan negatif yang mengelilingi inti atom."
+      },
+      {
+        "name": "Proton",
+        "score": 20,
+        "fact": "Proton bermuatan positif dan menentukan nomor atom suatu unsur."
+      },
+      {
+        "name": "Hukum Newton Pertama",
+        "score": 25,
+        "fact": "Hukum ini menyatakan bahwa benda tetap diam atau bergerak lurus beraturan kecuali dipengaruhi gaya eksternal."
+      },
+      {
+        "name": "Neutron",
+        "score": 40,
+        "fact": "Neutron netral secara listrik dan berada di inti atom bersama proton."
+      },
+      {
+        "name": "Hukum Kepler Pertama",
+        "score": 50,
+        "fact": "Hukum ini menjelaskan bahwa planet mengorbit matahari dengan ellips, dengan matahari di salah satu fokus."
+      },
+      {
+        "name": "Hukum Termodinamika Pertama",
+        "score": 60,
+        "fact": "Hukum ini menyatakan bahwa energi tidak dapat diciptakan atau dimusnahkan, hanya berubah bentuk."
+      },
+      {
+        "name": "Quark",
+        "score": 70,
+        "fact": "Quark adalah partikel dasar yang membentuk proton dan neutron, ada enam jenis."
+      },
+      {
+        "name": "Hukum Relativitas Khusus Einstein",
+        "score": 80,
+        "fact": "Hukum ini menyatakan bahwa kecepatan cahaya konstan dan tidak tergantung pada gerak pengamat."
+      },
+      {
+        "name": "Hukum Coulomb",
+        "score": 85,
+        "fact": "Hukum ini menjelaskan gaya tarik atau tolak antara dua muatan listrik sebanding dengan produk muatan dan berbanding terbalik dengan kuadrat jarak."
+      },
+      {
+        "name": "Boson Higgs",
+        "score": 92,
+        "fact": "Boson Higgs memberi massa pada partikel lain melalui mekanisme Higgs."
+      },
+      {
+        "name": "Hukum Gravitasi Newton",
+        "score": 95,
+        "fact": "Hukum ini menjelaskan gaya tarik antara dua massa berbanding langsung dengan produk massa dan terbalik kuadrat jarak."
+      },
+      {
+        "name": "Hukum Kekekalan Momentum",
+        "score": 98,
+        "fact": "Hukum ini menyatakan bahwa total momentum sistem tertutup tetap konstan jika tidak ada gaya eksternal."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mwverv3t-a7c",
+    "theme": "umum",
+    "title": "Sebutkan Varietas kopi dan teh terkenal dunia",
+    "hint": "Coba tebak nama kopi atau teh yang terkenal di dunia",
+    "educationalNote": "Mengetahui varietas kopi dan teh membantu memperkaya pengetahuan tentang budaya minuman global.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Arabika (Coffea arabica)",
+        "score": 12,
+        "fact": "Varietas kopi paling populer di dunia, dikenal dengan rasa lembut dan aroma kompleks."
+      },
+      {
+        "name": "Robusta (Coffea canephora)",
+        "score": 20,
+        "fact": "Kopi ini memiliki kandungan kafein lebih tinggi dan rasa lebih pahit, sering digunakan dalam espresso."
+      },
+      {
+        "name": "Caturra",
+        "score": 32,
+        "fact": "Varietas kopi asli Brasil, unggul karena ukuran biji kecil dan produksi tinggi."
+      },
+      {
+        "name": "Ethiopian Yirgacheffe",
+        "score": 36,
+        "fact": "Dikenal dengan aroma bunga dan rasa asam segar, berasal dari wilayah Yirgacheffe Ethiopia."
+      },
+      {
+        "name": "Sumatra Mandheling",
+        "score": 48,
+        "fact": "Kopi ini memiliki profil rasa earthy dan sedikit manis, populer di kalangan pencinta kopi."
+      },
+      {
+        "name": "Kenyan AA",
+        "score": 62,
+        "fact": "Dihasilkan di Kenya, biji berukuran besar dengan rasa asam dan buah."
+      },
+      {
+        "name": "Darjeeling Tea",
+        "score": 66,
+        "fact": "Teh hijau premium dari India, sering disebut 'Champagne of teas' karena rasa ringan."
+      },
+      {
+        "name": "Assam Tea",
+        "score": 78,
+        "fact": "Teh hitam kuat dan berkarakter, berasal dari wilayah Assam di India."
+      },
+      {
+        "name": "Matcha",
+        "score": 86,
+        "fact": "Bubuk teh hijau Jepang, dikonsumsi dalam ritual teh tradisional."
+      },
+      {
+        "name": "Jasmine Tea",
+        "score": 90,
+        "fact": "Teh hijau yang ditusuk bunga melati, menghasilkan aroma harum."
+      },
+      {
+        "name": "Oolong",
+        "score": 94,
+        "fact": "Teh semi-fermentasi dengan rasa antara hijau dan hitam, populer di Taiwan."
+      },
+      {
+        "name": "Pu-erh",
+        "score": 99,
+        "fact": "Teh fermentasi khas Yunnan, dikenal dengan rasa tanah dan aroma unik."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mwverwmf-g0y",
+    "theme": "umum",
+    "title": "Sebutkan Atlet dan legenda olahraga dunia",
+    "hint": "Coba pikirkan nama-nama yang pernah meraih medali emas di Olimpiade.",
+    "educationalNote": "Olahraga mengajarkan kerja keras, disiplin, dan semangat sportivitas.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Usain Bolt",
+        "score": 12,
+        "fact": "Memenangkan 8 medali emas Olimpiade."
+      },
+      {
+        "name": "Serena Williams",
+        "score": 20,
+        "fact": "Memiliki 23 gelar Grand Slam."
+      },
+      {
+        "name": "Pelé",
+        "score": 32,
+        "fact": "Mencetak lebih dari 1.000 gol sepanjang karier."
+      },
+      {
+        "name": "Nadia Comăneci",
+        "score": 36,
+        "fact": "Mendapatkan skor sempurna 10 di Olimpiade 1976."
+      },
+      {
+        "name": "Michael Phelps",
+        "score": 48,
+        "fact": "Memiliki 23 medali emas Olimpiade, jumlah tertinggi."
+      },
+      {
+        "name": "Roger Federer",
+        "score": 62,
+        "fact": "Menang 20 gelar Grand Slam, rekor terbuka."
+      },
+      {
+        "name": "Haile Gebrselassie",
+        "score": 66,
+        "fact": "Menang 2 medali emas maraton Olimpiade 2004 dan 2008."
+      },
+      {
+        "name": "Simone Biles",
+        "score": 78,
+        "fact": "Mendapatkan 7 medali Olimpiade, termasuk 4 emas."
+      },
+      {
+        "name": "Allyson Felix",
+        "score": 86,
+        "fact": "Memenangkan 11 medali Olimpiade, 7 emas."
+      },
+      {
+        "name": "Jesse Owens",
+        "score": 90,
+        "fact": "Memenangkan 4 medali emas di Olimpiade 1936."
+      },
+      {
+        "name": "Muhammad Ali",
+        "score": 94,
+        "fact": "Menjadi juara dunia kelas berat 3 kali."
+      },
+      {
+        "name": "Jackie Joyner-Kersee",
+        "score": 99,
+        "fact": "Memenangkan 3 medali emas Olimpiade, termasuk 2 di lari 4x400m."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mwvhdyvk-apk",
+    "theme": "umum",
+    "title": "Sebutkan Roti & kue tradisional dari berbagai negara",
+    "hint": "Coba pikirkan makanan yang sering dipanggang atau digoreng.",
+    "educationalNote": "Makanan tradisional roti dan kue mencerminkan budaya serta teknik kuliner unik tiap negara.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Naan",
+        "score": 20,
+        "fact": "Naan is a leavened flatbread baked in a tandoor oven, commonly served with curries."
+      },
+      {
+        "name": "Pão de Queijo",
+        "score": 25,
+        "fact": "Pão de Queijo is a small cheese roll made from tapioca starch, naturally gluten‑free."
+      },
+      {
+        "name": "Baguette",
+        "score": 30,
+        "fact": "Baguette is a long, thin loaf of French bread known for its crisp crust and airy crumb."
+      },
+      {
+        "name": "Lefse",
+        "score": 40,
+        "fact": "Lefse is a soft potato flatbread traditionally rolled thin and cooked on a griddle."
+      },
+      {
+        "name": "Bánh mì",
+        "score": 48,
+        "fact": "Bánh mì is a Vietnamese sandwich combining a crispy baguette with pickled vegetables and herbs."
+      },
+      {
+        "name": "Pão de Alheira",
+        "score": 55,
+        "fact": "Pão de Alheira is a sausage‑filled bread made from pork and bread, originally a Jewish recipe."
+      },
+      {
+        "name": "Kue Cubit",
+        "score": 70,
+        "fact": "Kue Cubit is a small, sweet pancake from Indonesia, often topped with chocolate sprinkles."
+      },
+      {
+        "name": "Mochi",
+        "score": 78,
+        "fact": "Mochi is a chewy rice cake made from pounded glutinous rice, commonly filled with sweet red bean paste."
+      },
+      {
+        "name": "Samosa",
+        "score": 85,
+        "fact": "Samosa is a fried pastry filled with spiced potatoes, peas, and sometimes meat, popular across South Asia."
+      },
+      {
+        "name": "Bánh Xèo",
+        "score": 92,
+        "fact": "Bánh Xèo is a savory Vietnamese pancake made from rice flour, turmeric, and coconut milk, filled with shrimp and bean sprouts."
+      },
+      {
+        "name": "Pão de Ló",
+        "score": 95,
+        "fact": "Pão de Ló is a light, sponge‑like Portuguese cake made without eggs, relying on whipped egg whites for rise."
+      },
+      {
+        "name": "Kroppkaka",
+        "score": 98,
+        "fact": "Kroppkaka is a Swedish potato dumpling filled with pork, traditionally served with lingonberry jam."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mwvhe03o-r27",
+    "theme": "nusantara",
+    "title": "Sebutkan Rumah ibadah bersejarah di Indonesia",
+    "hint": "Tuliskan nama dan fakta singkat",
+    "educationalNote": "Kuis ini menampilkan rumah ibadah bersejarah di Indonesia, memperkenalkan warisan budaya dan sejarah agama.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Masjid Agung Banten",
+        "score": 12,
+        "fact": "Dibangun pada tahun 1526, merupakan masjid tertua di Indonesia."
+      },
+      {
+        "name": "Gereja Santo Yosef, Jakarta",
+        "score": 20,
+        "fact": "Dibangun pada tahun 1850, menjadi gereja Katolik pertama di Jakarta."
+      },
+      {
+        "name": "Pura Besakih, Bali",
+        "score": 32,
+        "fact": "Pura terbesar dan paling suci di Bali, terletak di lereng Gunung Agung."
+      },
+      {
+        "name": "Masjid Istiqlal, Jakarta",
+        "score": 36,
+        "fact": "Masjid terbesar di Asia Tenggara, dibangun pada tahun 1978."
+      },
+      {
+        "name": "Candi Borobudur",
+        "score": 48,
+        "fact": "Monumen Buddha abad ke-9, terdaftar sebagai Situs Warisan Dunia UNESCO."
+      },
+      {
+        "name": "Gereja Katedral Jakarta",
+        "score": 62,
+        "fact": "Dibangun pada tahun 1908 dengan arsitektur Gothic Revival."
+      },
+      {
+        "name": "Masjid Jami' Taman Sari, Yogyakarta",
+        "score": 66,
+        "fact": "Dibangun pada tahun 1790, terletak di kompleks taman kerajaan Taman Sari."
+      },
+      {
+        "name": "Pura Ulun Danu Beratan, Bedugul",
+        "score": 78,
+        "fact": "Pura air terletak di Danau Beratan, dibangun pada tahun 1693."
+      },
+      {
+        "name": "Candi Prambanan",
+        "score": 86,
+        "fact": "Kompleks candi Hindu abad ke-9, juga terdaftar UNESCO."
+      },
+      {
+        "name": "Masjid Raya Al-Azhar, Surabaya",
+        "score": 90,
+        "fact": "Masjid terbesar di Jawa Timur, dibangun pada tahun 1998."
+      },
+      {
+        "name": "Gereja St. Mary, Bandung",
+        "score": 94,
+        "fact": "Gereja tertua di Jawa Barat, dibangun pada tahun 1905."
+      },
+      {
+        "name": "Pura Luhur Uluwatu, Bali",
+        "score": 99,
+        "fact": "Pura tebing di Bali, dibangun pada abad ke-8 dan terkenal dengan pertunjukan Kecak."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mwvhe1yw-z0m",
+    "theme": "nusantara",
+    "title": "Sebutkan Hewan endemik langka Indonesia selain Komodo",
+    "hint": "Coba tebak hewan yang hanya hidup di Indonesia.",
+    "educationalNote": "Indonesia memiliki banyak spesies unik yang perlu dilindungi.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Javan Rhinoceros",
+        "score": 15,
+        "fact": "Hanya tinggal di hutan Jawa, kurang dari 75 ekor."
+      },
+      {
+        "name": "Sumatran Tiger",
+        "score": 20,
+        "fact": "Kucing besar ini hanya hidup di hutan Sumatera dan sangat langka."
+      },
+      {
+        "name": "Sumatran Elephant",
+        "score": 28,
+        "fact": "Gajah kecil ini hanya ditemukan di hutan Sumatera."
+      },
+      {
+        "name": "Sumatran Orangutan",
+        "score": 38,
+        "fact": "Mereka hidup di hutan Sumatera dan sangat pintar."
+      },
+      {
+        "name": "Sumatran Serow",
+        "score": 45,
+        "fact": "Kelinci besar ini hidup di pegunungan Sumatera."
+      },
+      {
+        "name": "Sumatran Clouded Leopard",
+        "score": 60,
+        "fact": "Kucing hutan ini memiliki pola belang yang unik."
+      },
+      {
+        "name": "Sumatran Gibbon",
+        "score": 70,
+        "fact": "Gibbon ini melompat dari cabang ke cabang di hutan Sumatera."
+      },
+      {
+        "name": "Sumatran Flying Frog",
+        "score": 78,
+        "fact": "Kelelawar ini bisa melayang di udara menggunakan kulit di antara kaki."
+      },
+      {
+        "name": "Sumatran Water Monitor",
+        "score": 84,
+        "fact": "Ular besar ini hidup di sungai Sumatera dan suka bermain di air."
+      },
+      {
+        "name": "Sumatran Pangolin",
+        "score": 92,
+        "fact": "Pangolin ini memiliki sisik keras dan suka memakan semut."
+      },
+      {
+        "name": "Sumatran Squirrel",
+        "score": 95,
+        "fact": "Kelinci kecil ini berwarna coklat dan hidup di hutan Sumatera."
+      },
+      {
+        "name": "Sumatran Rhinoceros",
+        "score": 98,
+        "fact": "Hanya tinggal di hutan Sumatera, jumlahnya kurang dari 100 ekor."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mwvhezlp-wpe",
+    "theme": "umum",
+    "title": "Sebutkan Bahan tekstil, serat, atau kain yang berbeda di dunia?",
+    "hint": "Coba pikirkan bahan yang paling sering dipakai di pakaian sehari-hari",
+    "educationalNote": "Bahan tekstil berasal dari berbagai sumber alami maupun buatan manusia, masing-masing memiliki karakteristik unik yang memengaruhi kenyamanan dan fungsi pakaian.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Katun",
+        "score": 12,
+        "fact": "Serat alami yang dihasilkan dari biji kapas, dikenal karena kelembutan dan daya serapnya."
+      },
+      {
+        "name": "Linen",
+        "score": 20,
+        "fact": "Serat alami dari tanaman kapas, memiliki sifat kuat dan tahan lama."
+      },
+      {
+        "name": "Wool",
+        "score": 30,
+        "fact": "Serat bulu domba, memberikan kehangatan dan elastisitas pada pakaian."
+      },
+      {
+        "name": "Ramie",
+        "score": 36,
+        "fact": "Serat tanaman yang kuat dan tahan lama, sering digunakan dalam campuran kain."
+      },
+      {
+        "name": "Modal",
+        "score": 48,
+        "fact": "Serat rayon yang terbuat dari pulp bambu, lembut dan tahan lama."
+      },
+      {
+        "name": "Tencel",
+        "score": 60,
+        "fact": "Serat lyocell yang ramah lingkungan, memiliki tekstur lembut dan tahan lama."
+      },
+      {
+        "name": "Alpaca",
+        "score": 66,
+        "fact": "Serat bulu alpaka, lebih ringan dan lebih hangat daripada wol domba."
+      },
+      {
+        "name": "Mohair",
+        "score": 78,
+        "fact": "Serat bulu kambing Anggora, dikenal karena kilau dan kelembutan."
+      },
+      {
+        "name": "Cashmere",
+        "score": 84,
+        "fact": "Serat bulu kambing Cashmere, sangat lembut dan sangat hangat."
+      },
+      {
+        "name": "Vicuna",
+        "score": 90,
+        "fact": "Serat bulu vicuna, salah satu serat paling langka dan mahal di dunia."
+      },
+      {
+        "name": "Spider silk",
+        "score": 94,
+        "fact": "Serat alami yang dihasilkan oleh laba-laba, kuat dan ringan."
+      },
+      {
+        "name": "Sea silk",
+        "score": 98,
+        "fact": "Serat yang diambil dari sisik ikan laut, sangat langka dan berharga."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mwxlmp39-rb2",
+    "theme": "sains",
+    "title": "Sebutkan Fakta menarik tentang paus dan mamalia laut dalam",
+    "hint": "Coba tebak jawaban yang paling unik!",
+    "educationalNote": "Kuis ini membantu mengenal keanekaragaman paus dan mamalia laut dalam serta perilaku unik mereka.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Baleen Whale",
+        "score": 12,
+        "fact": "Baleen whales filter plankton from water using comb-like plates in their mouths."
+      },
+      {
+        "name": "Sperm Whale",
+        "score": 20,
+        "fact": "Sperm whales dive to depths of over 2,000 meters to hunt giant squid."
+      },
+      {
+        "name": "Killer Whale",
+        "score": 28,
+        "fact": "Killer whales, also known as orcas, are the largest members of the dolphin family."
+      },
+      {
+        "name": "Dugong",
+        "score": 36,
+        "fact": "Dugongs are herbivorous marine mammals that graze on seagrass beds."
+      },
+      {
+        "name": "Narwhal",
+        "score": 48,
+        "fact": "Narwhals are known as the 'unicorns of the sea' due to their long, spiral tusk."
+      },
+      {
+        "name": "Blue Whale",
+        "score": 60,
+        "fact": "Blue whales are the largest animals that have ever lived, reaching lengths of up to 30 meters."
+      },
+      {
+        "name": "Cuvier's Beaked Whale",
+        "score": 66,
+        "fact": "Cuvier's beaked whales are rarely seen, spending most of their lives at depths beyond 1,000 meters."
+      },
+      {
+        "name": "Giant Finless Porpoise",
+        "score": 78,
+        "fact": "Giant finless porpoises inhabit deep, cold waters and can dive over 1,000 meters."
+      },
+      {
+        "name": "Bottlenose Dolphin",
+        "score": 84,
+        "fact": "Bottlenose dolphins use echolocation to navigate and hunt in murky waters."
+      },
+      {
+        "name": "Humpback Whale",
+        "score": 90,
+        "fact": "Humpback whales perform complex songs that can travel across entire oceans."
+      },
+      {
+        "name": "Beluga Whale",
+        "score": 94,
+        "fact": "Beluga whales are known for their white coloration and ability to mimic human speech sounds."
+      },
+      {
+        "name": "Giant Oceanic Whales",
+        "score": 98,
+        "fact": "The giant oceanic whale species, like the blue and fin whales, can grow longer than any land animal."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7ik9uu-ykh",
+    "theme": "geografi",
+    "title": "Sebutkan Kawah & Gunung Berapi Aktif di Dunia",
+    "hint": "Pilihlah 12 nama kawah atau gunung berapi yang masih aktif di seluruh dunia.",
+    "educationalNote": "Gunung berapi memainkan peran penting dalam pembentukan bumi dan memengaruhi iklim serta kehidupan manusia.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Kawah Toba",
+        "score": 12,
+        "fact": "Kawah Toba adalah kawah supervolcano terbesar di dunia, terletak di Sumatera Utara, Indonesia."
+      },
+      {
+        "name": "Mount Etna",
+        "score": 20,
+        "fact": "Mount Etna di Sisilia, Italia, adalah gunung berapi paling aktif di Eropa."
+      },
+      {
+        "name": "Mount Merapi",
+        "score": 32,
+        "fact": "Mount Merapi di Jawa Tengah, Indonesia, sering meletus dan menjadi salah satu gunung berapi paling aktif di dunia."
+      },
+      {
+        "name": "Kilauea",
+        "score": 36,
+        "fact": "Kilauea di Pulau Big Island, Hawaii, telah aktif hampir terus sejak 1983, menampilkan lava yang mengalir deras."
+      },
+      {
+        "name": "Mount Nyiragongo",
+        "score": 48,
+        "fact": "Mount Nyiragongo di Republik Demokratik Kongo memiliki lahar beracun yang mengalir cepat, membuatnya sangat berbahaya."
+      },
+      {
+        "name": "Mount St. Helens",
+        "score": 62,
+        "fact": "Mount St. Helens di Washington, Amerika Serikat, meletus pada 1980 dan mengubah lanskap sekitarnya secara drastis."
+      },
+      {
+        "name": "Kawah Ijen",
+        "score": 66,
+        "fact": "Kawah Ijen di Jawa Timur menghasilkan gas belerang beracun dan menampilkan cahaya biru spektakuler di malam hari."
+      },
+      {
+        "name": "Mount Tambora",
+        "score": 78,
+        "fact": "Mount Tambora meletus pada 1815, menghasilkan letusan paling dahsyat dalam sejarah modern dan menyebabkan 'Tahun Tanpa Musim Panas'."
+      },
+      {
+        "name": "Mount Vesuvius",
+        "score": 86,
+        "fact": "Mount Vesuvius di Italia menimbulkan letusan pada 79 M, memusnahkan kota Pompeii dan Herculaneum."
+      },
+      {
+        "name": "Kawah Anak Krakatau",
+        "score": 90,
+        "fact": "Kawah Anak Krakatau di Teluk Sunda, Indonesia, meletus pada 2018, menimbulkan tsunami yang mematikan."
+      },
+      {
+        "name": "Mount Mayon",
+        "score": 95,
+        "fact": "Mount Mayon di Filipina dikenal karena bentuknya yang hampir sempurna dan sering meletus secara tiba-tiba."
+      },
+      {
+        "name": "Mount Pelee",
+        "score": 99,
+        "fact": "Mount Pelee di Martinique, Karibia, meletus pada 1902, memusnahkan kota Saint-Pierre dan menandai letusan paling mematikan di wilayah Karibia."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7im949-hr1",
+    "theme": "umum",
+    "title": "Sebutkan Istilah arsitektur yang umum?",
+    "hint": "Coba tebak istilah arsitektur yang umum.",
+    "educationalNote": "Istilah arsitektur membantu memahami struktur bangunan.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Dinding",
+        "score": 15,
+        "fact": "Struktur vertikal yang menahan beban bangunan."
+      },
+      {
+        "name": "Jendela",
+        "score": 20,
+        "fact": "Bukaan pada dinding yang memungkinkan cahaya masuk."
+      },
+      {
+        "name": "Pintu",
+        "score": 25,
+        "fact": "Akses masuk dan keluar ruangan."
+      },
+      {
+        "name": "Atrium",
+        "score": 40,
+        "fact": "Ruang terbuka di tengah bangunan, seringkali dengan atap tinggi."
+      },
+      {
+        "name": "Balok",
+        "score": 50,
+        "fact": "Elemen horizontal yang menyalurkan beban ke kolom."
+      },
+      {
+        "name": "Kolom",
+        "score": 60,
+        "fact": "Pilar vertikal yang menopang atap atau lantai."
+      },
+      {
+        "name": "Lintasan",
+        "score": 70,
+        "fact": "Jalur atau ruang terbuka di dalam bangunan, biasanya di lantai atas."
+      },
+      {
+        "name": "Balkon",
+        "score": 80,
+        "fact": "Ruang terbuka di dinding luar, biasanya di lantai atas."
+      },
+      {
+        "name": "Teras",
+        "score": 85,
+        "fact": "Ruang terbuka di luar bangunan, seringkali di lantai dasar."
+      },
+      {
+        "name": "Klimaks",
+        "score": 92,
+        "fact": "Puncak atau titik tertinggi dalam desain arsitektur."
+      },
+      {
+        "name": "Dome",
+        "score": 95,
+        "fact": "Bentuk lengkung yang menutupi ruang, seringkali di atas kubah."
+      },
+      {
+        "name": "Pavilion",
+        "score": 98,
+        "fact": "Bangunan ringan, biasanya tanpa dinding, untuk tempat bersantai."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7j6fos-3wl",
+    "theme": "umum",
+    "title": "Sebutkan Istilah dasar pelayaran yang sering digunakan",
+    "hint": "Coba pikirkan istilah yang berkaitan dengan kapal, navigasi, dan peralatan pelayaran",
+    "educationalNote": "Istilah pelayaran membantu kita memahami dunia laut dan navigasi",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Bendera Layar",
+        "score": 12,
+        "fact": "Bendera kecil yang diturunkan di atas layar untuk menandai posisi kapal."
+      },
+      {
+        "name": "Kapal Pesiar",
+        "score": 20,
+        "fact": "Kapal komersial yang dirancang untuk perjalanan wisata di laut."
+      },
+      {
+        "name": "Peta Laut",
+        "score": 32,
+        "fact": "Peta yang memuat kedalaman, bahaya, dan jalur pelayaran."
+      },
+      {
+        "name": "Kompas Laut",
+        "score": 36,
+        "fact": "Alat navigasi yang menggunakan magnet bumi untuk menunjukkan arah."
+      },
+      {
+        "name": "Jalur Lintas Samudra",
+        "score": 48,
+        "fact": "Rute utama pelayaran antar benua yang menghubungkan pelabuhan besar."
+      },
+      {
+        "name": "Kapal Kargo",
+        "score": 62,
+        "fact": "Kapal yang membawa barang-barang komersial antar pelabuhan."
+      },
+      {
+        "name": "Sistem GPS",
+        "score": 66,
+        "fact": "Sistem satelit yang menentukan posisi kapal secara real-time."
+      },
+      {
+        "name": "Kapal Tunda",
+        "score": 78,
+        "fact": "Kapal yang menurunkan atau mengangkat kapal lain di pelabuhan."
+      },
+      {
+        "name": "Bendera Peringatan",
+        "score": 86,
+        "fact": "Bendera oranye menandakan kapal dalam keadaan darurat atau tidak dapat bergerak."
+      },
+      {
+        "name": "Kapal Kincir Angin",
+        "score": 90,
+        "fact": "Kapal kuno yang menggunakan tenaga angin untuk menggerakkan mesin."
+      },
+      {
+        "name": "Sistem Radar Laut",
+        "score": 94,
+        "fact": "Radar yang memetakan objek di laut dengan gelombang radio untuk menghindari tabrakan."
+      },
+      {
+        "name": "Bendera Kapal Kecil",
+        "score": 99,
+        "fact": "Bendera biru menandakan kapal pelayaran kecil di perairan pelabuhan."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7lursp-tqj",
+    "theme": "sains",
+    "title": "Sebutkan Fenomena optik dan pemandangan langit langka",
+    "hint": "Cari contoh yang muncul di langit atau saat cuaca tertentu",
+    "educationalNote": "Fenomena optik membantu kita memahami interaksi cahaya dengan atmosfer",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Aurora Borealis",
+        "score": 12,
+        "fact": "Cahaya biru dan hijau yang menari di langit utara saat badai matahari."
+      },
+      {
+        "name": "Aurora Australis",
+        "score": 20,
+        "fact": "Cahaya biru dan hijau yang menari di langit selatan, mirip Aurora Borealis."
+      },
+      {
+        "name": "Solar eclipse",
+        "score": 30,
+        "fact": "Saat matahari tertutup oleh bulan, langit menjadi gelap sejenak."
+      },
+      {
+        "name": "Halos around the sun",
+        "score": 36,
+        "fact": "Lingkaran putih atau merah di sekitar matahari, terbentuk oleh kristal es di udara."
+      },
+      {
+        "name": "Moonbows",
+        "score": 48,
+        "fact": "Pelangi di atas bulan, muncul ketika air hujan menembus cahaya bulan."
+      },
+      {
+        "name": "Green flash",
+        "score": 60,
+        "fact": "Kilau hijau singkat di atas matahari saat terbenam, terlihat hanya sekian detik."
+      },
+      {
+        "name": "Sundog",
+        "score": 66,
+        "fact": "Titik cahaya terang di samping matahari, muncul karena kristal es di awan."
+      },
+      {
+        "name": "Double sunset",
+        "score": 78,
+        "fact": "Matahari terbenam dua kali karena gunung atau pulau memotong cahaya."
+      },
+      {
+        "name": "Fireball meteor",
+        "score": 84,
+        "fact": "Meteor terang yang menyambar langit, terlihat seperti bola api."
+      },
+      {
+        "name": "Ball lightning",
+        "score": 90,
+        "fact": "Ledakan listrik berbentuk bola yang muncul di dalam badai, sangat jarang."
+      },
+      {
+        "name": "Blue Moon",
+        "score": 94,
+        "fact": "Bulan yang tampak biru ketika hujan atau debu di udara, hanya terjadi sesekali."
+      },
+      {
+        "name": "Aurora in the tropics",
+        "score": 98,
+        "fact": "Aurora yang muncul di daerah dekat khatulistiwa, sangat jarang terlihat."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7mv8mh-2q4",
+    "theme": "umum",
+    "title": "Sebutkan Jenis kopi dan varietas teh terkenal dunia",
+    "hint": "Pilih jawaban yang paling akurat tentang kopi dan teh",
+    "educationalNote": "Mengetahui jenis kopi dan teh membantu memperluas pengetahuan budaya dan rasa",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Arabica",
+        "score": 15,
+        "fact": "Kopi Arabica berasal dari Ethiopia dan dikenal dengan rasa manis serta aroma buah."
+      },
+      {
+        "name": "Robusta",
+        "score": 20,
+        "fact": "Kopi Robusta tumbuh di ketinggian rendah dan mengandung lebih banyak kafein dibanding Arabica."
+      },
+      {
+        "name": "Ceylon Tea",
+        "score": 25,
+        "fact": "Ceylon Tea berasal dari Sri Lanka dan terkenal dengan rasa segar serta warna kuning cerah."
+      },
+      {
+        "name": "Darjeeling Tea",
+        "score": 40,
+        "fact": "Darjeeling Tea, yang tumbuh di Himachal Pradesh, India, sering disebut 'champagne teh' karena aroma khasnya."
+      },
+      {
+        "name": "Matcha",
+        "score": 50,
+        "fact": "Matcha adalah bubuk teh hijau Jepang yang diseduh langsung, kaya antioksidan dan rasa umami."
+      },
+      {
+        "name": "Earl Grey",
+        "score": 60,
+        "fact": "Earl Grey adalah teh hitam yang diberi aroma bergamot, populer di Inggris sejak abad ke-19."
+      },
+      {
+        "name": "Oolong",
+        "score": 70,
+        "fact": "Oolong adalah teh semi-fermentasi yang memiliki rasa antara teh hijau dan hitam, berasal dari Tiongkok."
+      },
+      {
+        "name": "Jasmine Tea",
+        "score": 80,
+        "fact": "Jasmine Tea disintingkan dengan bunga mawar, menghasilkan aroma harum dan rasa lembut."
+      },
+      {
+        "name": "Pu-erh",
+        "score": 85,
+        "fact": "Pu-erh adalah teh fermentasi dari Yunnan, Tiongkok, dikenal dengan rasa tanah dan umur panjang."
+      },
+      {
+        "name": "Turkish Coffee",
+        "score": 92,
+        "fact": "Turkish Coffee diseduh dengan bubuk halus dan biasanya disajikan dengan gula dan kayu manis."
+      },
+      {
+        "name": "Vietnamese Egg Coffee",
+        "score": 95,
+        "fact": "Vietnamese Egg Coffee menggabungkan kopi dengan putih telur kocok, menghasilkan minuman kental dan manis."
+      },
+      {
+        "name": "Kopi Luwak",
+        "score": 98,
+        "fact": "Kopi Luwak dibuat dari biji kopi yang telah dicerna oleh musang, menghasilkan rasa unik dan mahal."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7n24re-m5s",
+    "theme": "nusantara",
+    "title": "Sebutkan Tanaman obat tradisional Nusantara yang sering dipakai jamu",
+    "hint": "Cari 12 tanaman yang umum dan langka.",
+    "educationalNote": "Tanaman obat tradisional Indonesia kaya akan manfaat kesehatan dan telah digunakan selama berabad-abad.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Kunyit",
+        "score": 15,
+        "fact": "Kunyit dikenal sebagai bahan utama jamu dengan sifat antioksidan dan antiinflamasi."
+      },
+      {
+        "name": "Jahe",
+        "score": 20,
+        "fact": "Jahe membantu pencernaan dan mengurangi mual, sering digunakan dalam jamu tradisional."
+      },
+      {
+        "name": "Bawang Putih",
+        "score": 25,
+        "fact": "Bawang putih memiliki sifat antibakteri dan sering ditambahkan ke jamu untuk meningkatkan daya tahan tubuh."
+      },
+      {
+        "name": "Kencur",
+        "score": 40,
+        "fact": "Kencur memiliki aroma khas dan digunakan untuk meredakan sakit perut serta meningkatkan peredaran darah."
+      },
+      {
+        "name": "Sambiloto",
+        "score": 48,
+        "fact": "Sambiloto dikenal sebagai obat demam dan memiliki kandungan andrographolide yang kuat."
+      },
+      {
+        "name": "Kacip Fatimah",
+        "score": 55,
+        "fact": "Kacip Fatimah sering digunakan untuk kesehatan reproduksi wanita dan meningkatkan stamina."
+      },
+      {
+        "name": "Daun Sirsak",
+        "score": 70,
+        "fact": "Daun sirsak mengandung sirsakin yang membantu menurunkan gula darah dan memiliki sifat antikanker."
+      },
+      {
+        "name": "Cengkeh",
+        "score": 78,
+        "fact": "Cengkeh mengandung eugenol, memiliki sifat antiseptik dan sering ditambahkan ke jamu untuk rasa pedas."
+      },
+      {
+        "name": "Bunga Kacang",
+        "score": 84,
+        "fact": "Bunga kacang (Bauhinia variegata) digunakan dalam jamu untuk menurunkan tekanan darah dan menenangkan sistem saraf."
+      },
+      {
+        "name": "Santan",
+        "score": 92,
+        "fact": "Santan (coklat) mengandung lemak sehat dan sering menjadi bahan dasar jamu beraroma kaya."
+      },
+      {
+        "name": "Daun Jinten",
+        "score": 95,
+        "fact": "Daun jinten membantu pencernaan dan mengurangi gas, sering ditambahkan ke jamu tradisional."
+      },
+      {
+        "name": "Kacang Hijau",
+        "score": 98,
+        "fact": "Kacang hijau mengandung protein dan serat, sering dimasak menjadi jamu manis untuk menyehatkan tubuh."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7n2l4k-vtd",
+    "theme": "nusantara",
+    "title": "Sebutkan Kerajinan tangan khas daerah Indonesia",
+    "hint": "Pikirkan kerajinan dari pulau Jawa, Sumatera, Kalimantan, Sulawesi, Papua, dan Bali.",
+    "educationalNote": "Kerajinan tangan daerah Indonesia mencerminkan keanekaragaman budaya dan keahlian lokal.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Batik Pekalongan",
+        "score": 12,
+        "fact": "Batik Pekalongan dikenal dengan motif geometris dan warna cerah, sering dipakai dalam pakaian resmi."
+      },
+      {
+        "name": "Tenun Ikat Sidoarjo",
+        "score": 20,
+        "fact": "Tenun ikat Sidoarjo menggunakan teknik batik tenun dengan motif bunga dan garis-garis."
+      },
+      {
+        "name": "Songket Palembang",
+        "score": 30,
+        "fact": "Songket Palembang terbuat dari benang emas atau perak, dihiasi dengan motif tradisional Minangkabau."
+      },
+      {
+        "name": "Tenun Jawi",
+        "score": 36,
+        "fact": "Tenun Jawi Minangkabau menggunakan benang katun dan motif khas, sering dipakai sebagai sarung."
+      },
+      {
+        "name": "Anyaman Rotan Pagar Alam",
+        "score": 48,
+        "fact": "Anyaman rotan Pagar Alam dibuat dari rotan lokal, sering dipakai sebagai kerajinan rumah."
+      },
+      {
+        "name": "Tenun Bugis",
+        "score": 60,
+        "fact": "Tenun Bugis Sulawesi menggunakan benang sutra, motif geometris, dan sering dipakai dalam upacara."
+      },
+      {
+        "name": "Anyaman Bambu Batak",
+        "score": 66,
+        "fact": "Anyaman bambu Batak digunakan untuk membuat keranjang dan peralatan rumah tangga."
+      },
+      {
+        "name": "Tenun Toraja",
+        "score": 78,
+        "fact": "Tenun Toraja Sulawesi menggunakan motif garis dan warna merah, sering dipakai dalam upacara pemakaman."
+      },
+      {
+        "name": "Tenun Nias",
+        "score": 84,
+        "fact": "Tenun Nias Sumatera Utara menggunakan motif garis dan pola geometris, dibuat dari benang katun."
+      },
+      {
+        "name": "Anyaman Rumbia Kalimantan",
+        "score": 90,
+        "fact": "Anyaman rumbia Kalimantan dibuat dari serat rumbia, sering dipakai sebagai tas dan keranjang."
+      },
+      {
+        "name": "Tenun Papua",
+        "score": 94,
+        "fact": "Tenun Papua menggunakan benang katun dan motif tradisional, sering dipakai sebagai pakaian adat."
+      },
+      {
+        "name": "Batik Bali",
+        "score": 98,
+        "fact": "Batik Bali menggunakan motif bunga dan warna cerah, sering dipakai dalam upacara keagamaan."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7n9wmg-eux",
+    "theme": "nusantara",
+    "title": "Sebutkan Selat, Teluk, dan Semenanjung di Indonesia",
+    "hint": "Coba pikirkan wilayah di Indonesia yang memisahkan pulau atau menandai perbatasan pantai.",
+    "educationalNote": "Selat, teluk, dan semenanjung memainkan peran penting dalam navigasi, ekonomi, dan budaya Indonesia.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Selat Malaka",
+        "score": 15,
+        "fact": "Selat Malaka memisahkan Pulau Sumatera dan Pulau Jawa, dan merupakan jalur pelayaran penting dunia."
+      },
+      {
+        "name": "Teluk Jakarta",
+        "score": 20,
+        "fact": "Teluk Jakarta terletak di pesisir selatan Pulau Jawa dan menjadi pelabuhan utama Indonesia."
+      },
+      {
+        "name": "Semenanjung Borneo",
+        "score": 28,
+        "fact": "Semenanjung Borneo di Indonesia mencakup provinsi Kalimantan Selatan, Kalimantan Tengah, dan Kalimantan Timur."
+      },
+      {
+        "name": "Selat Sunda",
+        "score": 38,
+        "fact": "Selat Sunda terletak di antara Pulau Jawa dan Pulau Sumatera, memisahkan dua pulau besar di Indonesia."
+      },
+      {
+        "name": "Teluk Banten",
+        "score": 50,
+        "fact": "Teluk Banten berada di pesisir barat Pulau Jawa, di mana kota Banten terletak."
+      },
+      {
+        "name": "Semenanjung Kalimantan",
+        "score": 60,
+        "fact": "Semenanjung Kalimantan adalah bagian terbesar dari pulau Kalimantan yang berada di Indonesia."
+      },
+      {
+        "name": "Selat Lombok",
+        "score": 70,
+        "fact": "Selat Lombok memisahkan Pulau Lombok dan Pulau Sumbawa di Nusa Tenggara."
+      },
+      {
+        "name": "Teluk Lombok",
+        "score": 78,
+        "fact": "Teluk Lombok terletak di pantai barat Pulau Lombok dan dikenal dengan pantai berpasir putih."
+      },
+      {
+        "name": "Semenanjung Sumatera",
+        "score": 84,
+        "fact": "Semenanjung Sumatera mencakup sebagian besar Pulau Sumatera, termasuk provinsi Sumatera Utara, Sumatera Barat, dan Sumatera Selatan."
+      },
+      {
+        "name": "Selat Karimun",
+        "score": 92,
+        "fact": "Selat Karimun terletak di antara Pulau Sumatera dan Pulau Riau, dan menjadi jalur pelayaran penting di Malaka."
+      },
+      {
+        "name": "Teluk Karimun",
+        "score": 95,
+        "fact": "Teluk Karimun berada di pesisir barat Pulau Riau, dan merupakan pelabuhan utama di wilayah Riau."
+      },
+      {
+        "name": "Semenanjung Kalimantan Selatan",
+        "score": 98,
+        "fact": "Semenanjung Kalimantan Selatan terletak di bagian selatan Kalimantan, meliputi kota Banjarmasin."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7nadmd-bqk",
+    "theme": "umum",
+    "title": "Sebutkan Komposer musik klasik dan soundtrack dunia",
+    "hint": "Berikan nama 12 komposer terkenal",
+    "educationalNote": "Mengenal komposer membantu memahami evolusi musik klasik dan soundtrack.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Ludwig van Beethoven",
+        "score": 12,
+        "fact": "Pencipta 'Ode to Joy' yang terkenal."
+      },
+      {
+        "name": "Wolfgang Amadeus Mozart",
+        "score": 20,
+        "fact": "Menyusun lebih dari 600 karya, termasuk 'The Magic Flute'."
+      },
+      {
+        "name": "Johann Sebastian Bach",
+        "score": 32,
+        "fact": "Mahir dalam komposisi orkestra dan karya gereja."
+      },
+      {
+        "name": "Claude Debussy",
+        "score": 36,
+        "fact": "Penggerak musik impressionis, terkenal dengan 'Clair de Lune'."
+      },
+      {
+        "name": "Antonio Vivaldi",
+        "score": 48,
+        "fact": "Dikenal sebagai 'The Red Priest' dan komposer 'The Four Seasons'."
+      },
+      {
+        "name": "John Williams",
+        "score": 62,
+        "fact": "Menciptakan soundtrack ikonik seperti 'Star Wars' dan 'Indiana Jones'."
+      },
+      {
+        "name": "Igor Stravinsky",
+        "score": 66,
+        "fact": "Menciptakan 'The Rite of Spring' yang memicu kontroversi."
+      },
+      {
+        "name": "Ennio Morricone",
+        "score": 78,
+        "fact": "Membuat soundtrack spaghetti western, termasuk 'The Good, the Bad and the Ugly'."
+      },
+      {
+        "name": "Hans Zimmer",
+        "score": 86,
+        "fact": "Menciptakan soundtrack modern seperti 'Inception' dan 'Interstellar'."
+      },
+      {
+        "name": "Arvo Pärt",
+        "score": 90,
+        "fact": "Komposer minimalis Estonia, terkenal dengan 'Spiegel im Spiegel'."
+      },
+      {
+        "name": "Philip Glass",
+        "score": 95,
+        "fact": "Pionir musik minimalis, menciptakan 'Glassworks'."
+      },
+      {
+        "name": "Ryuichi Sakamoto",
+        "score": 99,
+        "fact": "Menciptakan soundtrack 'Merry Christmas Mr. Lawrence' dan 'The Last Emperor'."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7ns1q2-kvs",
+    "lang": "en",
+    "theme": "umum",
+    "title": "Name a fermented food from each of these regions",
+    "hint": "Think of traditional dishes that rely on fermentation.",
+    "educationalNote": "Fermentation preserves food and creates unique flavors.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Kimchi",
+        "score": 15,
+        "fact": "A spicy Korean cabbage dish fermented with garlic and chili."
+      },
+      {
+        "name": "Sauerkraut",
+        "score": 20,
+        "fact": "Cabbage fermented with salt, popular in German cuisine."
+      },
+      {
+        "name": "Kombucha",
+        "score": 28,
+        "fact": "A sweet tea drink fermented with a symbiotic culture of bacteria and yeast."
+      },
+      {
+        "name": "Natto",
+        "score": 40,
+        "fact": "Fermented soybeans known for their strong aroma and sticky texture."
+      },
+      {
+        "name": "Lassi",
+        "score": 48,
+        "fact": "A yogurt-based drink fermented with spices, common in Punjab."
+      },
+      {
+        "name": "Tepache",
+        "score": 58,
+        "fact": "A pineapple-based beverage fermented with corn masa."
+      },
+      {
+        "name": "Miso",
+        "score": 70,
+        "fact": "Fermented soybean paste used in soups and sauces."
+      },
+      {
+        "name": "Kvass",
+        "score": 78,
+        "fact": "A low-alcohol beverage made from fermented rye bread."
+      },
+      {
+        "name": "Tempeh",
+        "score": 84,
+        "fact": "A firm cake of fermented soybeans, high in protein."
+      },
+      {
+        "name": "Idli",
+        "score": 92,
+        "fact": "Steamed cakes made from fermented rice and lentil batter."
+      },
+      {
+        "name": "Bánh Pao",
+        "score": 96,
+        "fact": "A Vietnamese fermented rice cake with a chewy texture."
+      },
+      {
+        "name": "Bori",
+        "score": 98,
+        "fact": "A fermented barley drink traditionally brewed in rural Ethiopia."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7odky7-ugq",
+    "lang": "id",
+    "theme": "umum",
+    "title": "Sebutkan Istilah penting dalam fotografi dan film",
+    "hint": "Coba pikirkan komponen dasar dan teknik yang sering dipakai",
+    "educationalNote": "Istilah fotografi membantu memahami cara kerja kamera dan film",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Aperture",
+        "score": 12,
+        "fact": "Bukaan lensa yang mengatur jumlah cahaya masuk ke sensor."
+      },
+      {
+        "name": "Shutter Speed",
+        "score": 20,
+        "fact": "Waktu lampu rana terbuka, memengaruhi kebekuan atau blur."
+      },
+      {
+        "name": "ISO",
+        "score": 32,
+        "fact": "Sensitivitas sensor terhadap cahaya, memengaruhi kecerahan gambar."
+      },
+      {
+        "name": "Depth of Field",
+        "score": 36,
+        "fact": "Jarak area fokus yang tajam di depan dan belakang subjek."
+      },
+      {
+        "name": "Focal Length",
+        "score": 48,
+        "fact": "Panjang fokus lensa, memengaruhi sudut pandang dan zoom."
+      },
+      {
+        "name": "Exposure Triangle",
+        "score": 62,
+        "fact": "Hubungan antara aperture, shutter speed, dan ISO dalam pencahayaan."
+      },
+      {
+        "name": "Bokeh",
+        "score": 66,
+        "fact": "Efek latar belakang blur yang indah, tergantung pada lensa."
+      },
+      {
+        "name": "HDR",
+        "score": 78,
+        "fact": "Teknik menggabungkan beberapa eksposur untuk rentang dinamis tinggi."
+      },
+      {
+        "name": "Macro",
+        "score": 86,
+        "fact": "Fotografi close-up dengan detail tajam pada objek kecil."
+      },
+      {
+        "name": "Film Speed",
+        "score": 90,
+        "fact": "Nilai ISO pada film analog, menunjukkan sensitivitas cahaya."
+      },
+      {
+        "name": "Grain",
+        "score": 94,
+        "fact": "Tekstur kecil pada film analog yang menambah karakter visual."
+      },
+      {
+        "name": "Push/Pull Processing",
+        "score": 99,
+        "fact": "Teknik memodifikasi eksposur film untuk meningkatkan kontras atau detail."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7qkcxb-lu3",
+    "lang": "id",
+    "theme": "umum",
+    "title": "Sebutkan Varietas Kopi & Teh Terkenal Dunia",
+    "hint": "Coba pikirkan nama-nama yang sering muncul di kafe dan pasar internasional",
+    "educationalNote": "Kopi dan teh memiliki sejarah panjang yang memengaruhi budaya dan ekonomi global.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Arabika",
+        "score": 12,
+        "fact": "Kopi Arabika berasal dari Ethiopia dan dikenal dengan rasa asam serta aroma buah."
+      },
+      {
+        "name": "Robusta",
+        "score": 20,
+        "fact": "Kopi Robusta memiliki kandungan kafein lebih tinggi dan sering dipakai dalam espresso."
+      },
+      {
+        "name": "Assam",
+        "score": 30,
+        "fact": "Teh Assam berasal dari India dan terkenal dengan rasa kuat serta warna cokelat gelap."
+      },
+      {
+        "name": "Kona",
+        "score": 36,
+        "fact": "Kopi Kona tumbuh di pulau Hawaii dan dianggap sebagai salah satu kopi paling eksklusif."
+      },
+      {
+        "name": "Darjeeling",
+        "score": 48,
+        "fact": "Teh Darjeeling, sering disebut 'Champagne of Teas', berasal dari pegunungan Himalaya."
+      },
+      {
+        "name": "Kopi Luwak",
+        "score": 60,
+        "fact": "Kopi Luwak diproduksi dari biji kopi yang telah dicerna oleh musang, menghasilkan rasa unik."
+      },
+      {
+        "name": "Kopi Gesi",
+        "score": 66,
+        "fact": "Kopi Gesi, juga dikenal sebagai kopi 'Kopi Gusi', berasal dari Sumatra dan memiliki aroma khas."
+      },
+      {
+        "name": "Teh Pu-erh",
+        "score": 78,
+        "fact": "Teh Pu-erh berasal dari Yunnan, Cina, dan difermentasi sehingga rasanya lebih berat."
+      },
+      {
+        "name": "Kopi Toraja",
+        "score": 86,
+        "fact": "Kopi Toraja tumbuh di dataran tinggi Sulawesi, dikenal dengan rasa manis dan aroma buah."
+      },
+      {
+        "name": "Kopi Kintamani",
+        "score": 90,
+        "fact": "Kopi Kintamani berasal dari Bali, ditanam di lereng Gunung Batur, dan memiliki aroma kopi dengan sentuhan rempah."
+      },
+      {
+        "name": "Teh Yunnan",
+        "score": 94,
+        "fact": "Teh Yunnan, salah satu varietas teh hijau tertua, tumbuh di dataran tinggi Yunnan, Cina."
+      },
+      {
+        "name": "Kopi Lintong",
+        "score": 99,
+        "fact": "Kopi Lintong, varietas kopi Arabika Indonesia, dikenal dengan rasa asam segar dan aroma buah tropis."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7qlawj-qe3",
+    "lang": "id",
+    "theme": "umum",
+    "title": "Sebutkan Makanan fermentasi dari berbagai negara",
+    "hint": "Makanan yang difermentasi secara tradisional di banyak budaya",
+    "educationalNote": "Fermentasi tidak hanya menambah rasa, tetapi juga meningkatkan nilai gizi dan kesehatan pencernaan.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Kimchi",
+        "score": 15,
+        "fact": "Kimchi adalah sayuran fermentasi khas Korea yang biasanya terbuat dari kubis dan bawang putih."
+      },
+      {
+        "name": "Sauerkraut",
+        "score": 20,
+        "fact": "Sauerkraut adalah kubis fermentasi asal Jerman yang dikenal karena kandungan probiotiknya."
+      },
+      {
+        "name": "Yogurt",
+        "score": 25,
+        "fact": "Yogurt adalah produk susu fermentasi yang populer di Turki, kaya akan bakteri baik untuk usus."
+      },
+      {
+        "name": "Miso",
+        "score": 40,
+        "fact": "Miso adalah pasta kedelai fermentasi Jepang yang sering digunakan sebagai bumbu sup."
+      },
+      {
+        "name": "Kefir",
+        "score": 50,
+        "fact": "Kefir adalah minuman susu fermentasi Rusia yang mengandung ribuan mikroba baik."
+      },
+      {
+        "name": "Kombucha",
+        "score": 60,
+        "fact": "Kombucha adalah teh manis fermentasi asal Tiongkok, terkenal dengan rasa asam dan gelembung."
+      },
+      {
+        "name": "Tempeh",
+        "score": 70,
+        "fact": "Tempeh adalah produk kedelai fermentasi Indonesia yang kaya protein dan serat."
+      },
+      {
+        "name": "Natto",
+        "score": 80,
+        "fact": "Natto adalah kedelai fermentasi Jepang yang memiliki tekstur lengket dan aroma kuat."
+      },
+      {
+        "name": "Idli",
+        "score": 85,
+        "fact": "Idli adalah kue beras dan lentil fermentasi tradisional India, biasanya dikukus."
+      },
+      {
+        "name": "Sourdough Bread",
+        "score": 90,
+        "fact": "Sourdough bread adalah roti yang difermentasi dengan kultur alami, meningkatkan rasa dan pencernaan."
+      },
+      {
+        "name": "Kvass",
+        "score": 95,
+        "fact": "Kvass adalah minuman fermentasi tradisional Rusia yang terbuat dari roti gandum, rendah alkohol."
+      },
+      {
+        "name": "Chicha",
+        "score": 99,
+        "fact": "Chicha adalah minuman fermentasi tradisional Peru yang dibuat dari jagung atau beras, sering dikonsumsi di festival."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7uysa0-mkh",
+    "lang": "id",
+    "theme": "umum",
+    "title": "Sebutkan Istilah atau perangkat penting dalam fotografi dan film",
+    "hint": "Coba pikirkan istilah atau alat yang sering dipakai",
+    "educationalNote": "Kuis ini membantu mengenal peralatan dan istilah penting dalam fotografi.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Lensa prime",
+        "score": 15,
+        "fact": "Lensa prime memiliki satu focal length tetap, biasanya lebih tajam dan lebih cepat daripada lensa zoom."
+      },
+      {
+        "name": "Tripod",
+        "score": 20,
+        "fact": "Tripod menstabilkan kamera, memungkinkan pemotretan dengan shutter speed lambat tanpa blur."
+      },
+      {
+        "name": "Filter ND",
+        "score": 25,
+        "fact": "Filter neutral density (ND) mengurangi intensitas cahaya, memungkinkan penggunaan aperture besar atau shutter speed lambat."
+      },
+      {
+        "name": "Kamera mirrorless",
+        "score": 38,
+        "fact": "Kamera mirrorless tidak memiliki cermin, sehingga lebih ringan dan lebih kecil dibandingkan DSLR."
+      },
+      {
+        "name": "ISO",
+        "score": 45,
+        "fact": "ISO mengukur sensitivitas sensor terhadap cahaya; nilai tinggi cocok untuk kondisi gelap."
+      },
+      {
+        "name": "Bokeh",
+        "score": 60,
+        "fact": "Bokeh merujuk pada kualitas blur latar belakang yang estetis, biasanya dihasilkan oleh lensa dengan aperture lebar."
+      },
+      {
+        "name": "Kamera medium format",
+        "score": 70,
+        "fact": "Kamera medium format menggunakan sensor lebih besar dari 35mm, menghasilkan detail tinggi dan rentang dinamis luas."
+      },
+      {
+        "name": "Pengaturan white balance",
+        "score": 78,
+        "fact": "White balance menyesuaikan warna agar gambar tampak netral, mengoreksi bias warna akibat sumber cahaya."
+      },
+      {
+        "name": "Kamera 4K",
+        "score": 84,
+        "fact": "Kamera 4K merekam video dengan resolusi 3840x2160 piksel, memberikan detail tajam dan ruang editing lebih."
+      },
+      {
+        "name": "Kamera 8K",
+        "score": 92,
+        "fact": "Kamera 8K merekam video dengan resolusi 7680x4320 piksel, menampilkan detail ekstrem dan fleksibilitas cropping."
+      },
+      {
+        "name": "Kamera hyperspectral",
+        "score": 95,
+        "fact": "Kamera hyperspectral menangkap data spektral di banyak band, berguna untuk analisis ilmiah dan pertanian."
+      },
+      {
+        "name": "Kamera time-lapse 360°",
+        "score": 98,
+        "fact": "Kamera time-lapse 360° merekam seluruh sudut pandang secara berulang, menghasilkan video panorama bergerak."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7v1nzv-tbu",
+    "lang": "id",
+    "theme": "sains",
+    "title": "Sebutkan Jamur konsumsi dan unik di alam?",
+    "hint": "Coba pikirkan jamur yang biasa di pasar dan yang langka di hutan.",
+    "educationalNote": "Jamur memiliki peran penting dalam ekosistem dan kuliner, dan memahami jenisnya dapat memperkaya pengetahuan sains Anda.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Jamur Shiitake",
+        "score": 12,
+        "fact": "Jamur Shiitake berasal dari Jepang dan sering digunakan dalam masakan Asia karena rasa umami yang kaya."
+      },
+      {
+        "name": "Jamur Portobello",
+        "score": 20,
+        "fact": "Portobello adalah varian matang dari jamur Portobello, dikenal karena dagingnya yang tebal dan tekstur yang mirip daging."
+      },
+      {
+        "name": "Jamur Champignon",
+        "score": 32,
+        "fact": "Champignon, atau jamur putih, adalah jenis jamur yang paling umum dijual di supermarket dan sering dipakai dalam salad dan sup."
+      },
+      {
+        "name": "Jamur Lion's Mane",
+        "score": 36,
+        "fact": "Lion's Mane memiliki bentuk menyerupai kumis singa dan dipercaya dapat meningkatkan fungsi otak dan sistem saraf."
+      },
+      {
+        "name": "Jamur Morel",
+        "score": 48,
+        "fact": "Morel memiliki rongga berbentuk kerucut dan sangat dicari karena rasa gurih serta aroma tanah yang khas."
+      },
+      {
+        "name": "Jamur Chaga",
+        "score": 62,
+        "fact": "Chaga tumbuh pada kayu birch dan sering dikonsumsi dalam bentuk teh, dikenal memiliki sifat antioksidan tinggi."
+      },
+      {
+        "name": "Jamur Enoki",
+        "score": 66,
+        "fact": "Enoki tumbuh dalam tumpukan kecil berwarna putih, sering dipakai dalam sup Jepang dan memiliki tekstur renyah."
+      },
+      {
+        "name": "Jamur Morel Biru",
+        "score": 78,
+        "fact": "Morel Biru memiliki warna biru kehijauan pada permukaan dan ditemukan di hutan hujan tropis, sangat langka."
+      },
+      {
+        "name": "Jamur Fly Agaric",
+        "score": 86,
+        "fact": "Fly Agaric memiliki warna merah cerah dengan bintik putih, terkenal dalam cerita rakyat, namun tidak aman untuk dikonsumsi."
+      },
+      {
+        "name": "Jamur Puyuma",
+        "score": 90,
+        "fact": "Puyuma, jamur langka di Asia Tenggara, memiliki aroma buah-buahan dan sering ditemukan di hutan bambu."
+      },
+      {
+        "name": "Jamur Black Trumpet",
+        "score": 94,
+        "fact": "Black Trumpet tumbuh di tanah berpasir, memiliki warna hitam pekat, dan sangat dicari oleh koki gourmet."
+      },
+      {
+        "name": "Jamur Velvet Foot",
+        "score": 99,
+        "fact": "Velvet Foot tumbuh di tanah berumput, memiliki kulit lembut berwarna coklat, dan sangat langka di seluruh dunia."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7v240t-3gv",
+    "lang": "id",
+    "theme": "umum",
+    "title": "Sebutkan Seniman terkenal dunia?",
+    "hint": "Nama seniman yang dikenal lewat karya seni mereka.",
+    "educationalNote": "Seniman memainkan peran penting dalam menciptakan budaya dan sejarah seni.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Leonardo da Vinci",
+        "score": 15,
+        "fact": "Dia melukis Mona Lisa."
+      },
+      {
+        "name": "Vincent van Gogh",
+        "score": 20,
+        "fact": "Dia terkenal dengan lukisan bunga matahari."
+      },
+      {
+        "name": "Pablo Picasso",
+        "score": 28,
+        "fact": "Dia menciptakan gaya kubisme."
+      },
+      {
+        "name": "Frida Kahlo",
+        "score": 38,
+        "fact": "Dia melukis tentang identitas dan penderitaan."
+      },
+      {
+        "name": "Claude Monet",
+        "score": 50,
+        "fact": "Dia terkenal dengan lukisan taman di Giverny."
+      },
+      {
+        "name": "Salvador Dalí",
+        "score": 60,
+        "fact": "Dia menciptakan lukisan surealis seperti 'The Persistence of Memory'."
+      },
+      {
+        "name": "Yayoi Kusama",
+        "score": 70,
+        "fact": "Dia terkenal dengan pola titik dan instalasi lampu."
+      },
+      {
+        "name": "Ai Weiwei",
+        "score": 78,
+        "fact": "Dia seniman kontemporer asal Tiongkok yang juga aktivis."
+      },
+      {
+        "name": "Zaha Hadid",
+        "score": 84,
+        "fact": "Dia arsitek terkenal dengan desain futuristik."
+      },
+      {
+        "name": "Jackson Pollock",
+        "score": 92,
+        "fact": "Dia menciptakan teknik dripping pada lukisan."
+      },
+      {
+        "name": "Georgia O'Keeffe",
+        "score": 95,
+        "fact": "Dia melukis bunga besar dan lanskap Arizona."
+      },
+      {
+        "name": "M.C. Escher",
+        "score": 98,
+        "fact": "Dia membuat gambar tak terhingga dan ilusi optik."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7v2an3-w08",
+    "lang": "id",
+    "theme": "umum",
+    "title": "Sebutkan Pelukis & Seniman Terkenal Dunia",
+    "hint": "Coba sebutkan nama-nama seniman yang pernah menciptakan karya ikonik.",
+    "educationalNote": "Mengetahui seniman terkenal membantu kita memahami sejarah seni dan inspirasi kreatif.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Leonardo da Vinci",
+        "score": 15,
+        "fact": "Menciptakan Mona Lisa, lukisan paling terkenal di dunia."
+      },
+      {
+        "name": "Vincent van Gogh",
+        "score": 20,
+        "fact": "Terkenal dengan lukisan 'Starry Night' yang penuh warna."
+      },
+      {
+        "name": "Pablo Picasso",
+        "score": 30,
+        "fact": "Menciptakan gaya kubisme dan lukisan 'Guernica' yang kuat."
+      },
+      {
+        "name": "Frida Kahlo",
+        "score": 40,
+        "fact": "Menyuarakan identitas perempuan lewat lukisan autobiografi."
+      },
+      {
+        "name": "Claude Monet",
+        "score": 50,
+        "fact": "Pionir impresionisme, terkenal dengan seri 'Water Lilies'."
+      },
+      {
+        "name": "Georgia O'Keeffe",
+        "score": 60,
+        "fact": "Menggambar bunga besar dengan detail yang memukau."
+      },
+      {
+        "name": "Yayoi Kusama",
+        "score": 70,
+        "fact": "Seniman Jepang yang terkenal dengan pola titik dan instalasi tak terbatas."
+      },
+      {
+        "name": "Ai Weiwei",
+        "score": 80,
+        "fact": "Karya seni kontemporer yang sering mengangkat isu kebebasan berpendapat."
+      },
+      {
+        "name": "Kehinde Wiley",
+        "score": 85,
+        "fact": "Menggambar potret berwarna cerah dengan latar belakang motif geometris."
+      },
+      {
+        "name": "Zaha Hadid",
+        "score": 90,
+        "fact": "Arsitek dan seniman yang menciptakan bangunan futuristik dengan bentuk melengkung."
+      },
+      {
+        "name": "M.C. Escher",
+        "score": 95,
+        "fact": "Menciptakan ilustrasi ilusi optik yang memukau."
+      },
+      {
+        "name": "Anselm Kiefer",
+        "score": 98,
+        "fact": "Menggabungkan seni lukis dengan sejarah Jerman melalui tekstur berat."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7v2mur-no9",
+    "lang": "id",
+    "theme": "sains",
+    "title": "Sebutkan Mikroorganisme penting beserta fakta singkatnya",
+    "hint": "Coba pikirkan mikroorganisme yang membantu tubuh atau lingkungan.",
+    "educationalNote": "Mikroorganisme memainkan peran penting dalam kesehatan manusia, produksi makanan, dan ekosistem.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Lactobacillus",
+        "score": 12,
+        "fact": "Bakteri ini membantu pencernaan dan menjaga keseimbangan bakteri usus."
+      },
+      {
+        "name": "Escherichia coli",
+        "score": 20,
+        "fact": "Bakteri ini hidup di usus manusia dan dapat menjadi patogen bila tidak sehat."
+      },
+      {
+        "name": "Staphylococcus aureus",
+        "score": 30,
+        "fact": "Bakteri ini dapat menyebabkan infeksi kulit dan memproduksi racun berbahaya."
+      },
+      {
+        "name": "Mycobacterium tuberculosis",
+        "score": 36,
+        "fact": "Bakteri ini penyebab tuberkulosis, infeksi paru-paru yang menular."
+      },
+      {
+        "name": "Influenza virus",
+        "score": 48,
+        "fact": "Virus ini menyebabkan flu, menular lewat tetesan udara."
+      },
+      {
+        "name": "Rotavirus",
+        "score": 60,
+        "fact": "Virus ini penyebab diare berat pada bayi dan anak kecil."
+      },
+      {
+        "name": "Bacillus anthracis",
+        "score": 66,
+        "fact": "Bakteri ini penyebab anthrax, dapat menyerang kulit, paru, atau pencernaan."
+      },
+      {
+        "name": "SARS-CoV-2",
+        "score": 78,
+        "fact": "Virus ini penyebab COVID-19, menular lewat droplet dan kontak."
+      },
+      {
+        "name": "Clostridium botulinum",
+        "score": 84,
+        "fact": "Bakteri ini memproduksi racun botulinum, penyebab keracunan makanan."
+      },
+      {
+        "name": "Zika virus",
+        "score": 90,
+        "fact": "Virus ini menular lewat nyamuk, dapat menyebabkan kelainan pada janin."
+      },
+      {
+        "name": "Ebola virus",
+        "score": 94,
+        "fact": "Virus ini penyebab demam berdarah tinggi, menular lewat darah dan cairan tubuh."
+      },
+      {
+        "name": "Bacillus subtilis",
+        "score": 98,
+        "fact": "Bakteri ini sering digunakan dalam bioteknologi untuk produksi enzim dan vaksin."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7v491a-6ho",
+    "lang": "id",
+    "theme": "umum",
+    "title": "Sebutkan Istilah penting fotografi dan film",
+    "hint": "Pikirkan peralatan dan kata kunci yang sering muncul di studio",
+    "educationalNote": "Berbagai istilah ini membantu memahami proses kreatif dalam fotografi dan sinema.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Lensa prime",
+        "score": 12,
+        "fact": "Lensa dengan panjang fokus tetap, tidak zoom."
+      },
+      {
+        "name": "Aperture",
+        "score": 20,
+        "fact": "Bukaan lensa yang mengatur kedalaman bidang."
+      },
+      {
+        "name": "Shutter speed",
+        "score": 30,
+        "fact": "Lamanya waktu sensor atau film terbuka untuk eksposur."
+      },
+      {
+        "name": "ISO",
+        "score": 36,
+        "fact": "Sensitivitas sensor atau film terhadap cahaya."
+      },
+      {
+        "name": "Bokeh",
+        "score": 48,
+        "fact": "Efek estetis blur latar belakang pada foto."
+      },
+      {
+        "name": "Depth of field",
+        "score": 60,
+        "fact": "Area yang tampak tajam dalam satu gambar."
+      },
+      {
+        "name": "White balance",
+        "score": 66,
+        "fact": "Pengaturan suhu warna agar putih tampak netral."
+      },
+      {
+        "name": "Film speed",
+        "score": 78,
+        "fact": "Nilai ISO film yang menunjukkan sensitivitasnya."
+      },
+      {
+        "name": "Negative",
+        "score": 84,
+        "fact": "Rekaman film dengan warna terbalik yang diubah menjadi positif."
+      },
+      {
+        "name": "Exposure triangle",
+        "score": 90,
+        "fact": "Kombinasi aperture, shutter speed, dan ISO untuk eksposur."
+      },
+      {
+        "name": "Aspect ratio",
+        "score": 94,
+        "fact": "Perbandingan lebar dan tinggi gambar atau layar."
+      },
+      {
+        "name": "Dynamic range",
+        "score": 98,
+        "fact": "Rentang kontras antara area terang dan gelap yang dapat ditangkap."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7v4jo5-ynx",
+    "lang": "id",
+    "theme": "geografi",
+    "title": "Sebutkan Air Terjun Terkenal di Indonesia & Dunia",
+    "hint": "Coba pikirkan tempat-tempat menakjubkan yang menurunkan air ke bumi",
+    "educationalNote": "Air terjun tidak hanya menakjubkan secara visual, tetapi juga penting bagi ekosistem dan budaya lokal.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Air Terjun Kawah Putih",
+        "score": 15,
+        "fact": "Terletak di Jawa Barat, dikenal dengan air berwarna turquoise yang memukau."
+      },
+      {
+        "name": "Air Terjun Sekumpul",
+        "score": 20,
+        "fact": "Di Papua, memiliki 10 puncak air yang dikelilingi hutan hujan tropis."
+      },
+      {
+        "name": "Air Terjun Tumpak Sewu",
+        "score": 30,
+        "fact": "Di Jawa, terdiri dari 50 puncak air, menjadi air terjun terbesar di pulau tersebut."
+      },
+      {
+        "name": "Air Terjun Bromo",
+        "score": 40,
+        "fact": "Berada di Jawa Timur, dikelilingi oleh kawah gunung berapi yang menambah keindahan."
+      },
+      {
+        "name": "Air Terjun Mamberamo",
+        "score": 50,
+        "fact": "Di Papua, merupakan air terjun terbesar di provinsi tersebut dengan ketinggian 30 meter."
+      },
+      {
+        "name": "Air Terjun Jatiluhur",
+        "score": 60,
+        "fact": "Terletak di Jawa Barat, bagian dari danau Jatiluhur yang juga berfungsi sebagai waduk."
+      },
+      {
+        "name": "Angel Falls",
+        "score": 70,
+        "fact": "Di Venezuela, merupakan air terjun tertinggi di dunia dengan ketinggian 979 meter."
+      },
+      {
+        "name": "Iguazu Falls",
+        "score": 80,
+        "fact": "Terletak di perbatasan Argentina dan Brasil, memiliki 275 puncak air sepanjang 2,7 kilometer."
+      },
+      {
+        "name": "Tugela Falls",
+        "score": 86,
+        "fact": "Di Afrika Selatan, memiliki total ketinggian 948 meter dengan tujuh tingkat."
+      },
+      {
+        "name": "Yosemite Falls",
+        "score": 90,
+        "fact": "Di Amerika Serikat, memiliki ketinggian 739 meter, menjadi air terjun tertinggi di Amerika Utara."
+      },
+      {
+        "name": "Victoria Falls",
+        "score": 95,
+        "fact": "Terletak di Zambia dan Zimbabwe, ketinggiannya 108 meter dan lebar 1,7 kilometer."
+      },
+      {
+        "name": "Dettifoss",
+        "score": 99,
+        "fact": "Di Islandia, dikenal sebagai air terjun paling kuat di Eropa dengan ketinggian 44 meter."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7xrj6n-r8s",
+    "lang": "id",
+    "theme": "geografi",
+    "title": "Sebutkan Pelabuhan dan bandara tersibuk di dunia?",
+    "hint": "Cek data lalu lintas pelabuhan dan bandara.",
+    "educationalNote": "Data ini membantu memahami dinamika perdagangan dan transportasi global.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Pelabuhan Shanghai",
+        "score": 15,
+        "fact": "Pelabuhan Shanghai adalah pelabuhan tersibuk di dunia berdasarkan volume kontainer pada tahun 2022, menampung lebih dari 43 juta TEU."
+      },
+      {
+        "name": "Pelabuhan Singapore",
+        "score": 20,
+        "fact": "Pelabuhan Singapore memegang posisi kedua terpadat di dunia, dengan lebih dari 37 juta TEU pada tahun 2022."
+      },
+      {
+        "name": "Bandara Hartsfield-Jackson Atlanta",
+        "score": 25,
+        "fact": "Bandara Hartsfield-Jackson Atlanta di Atlanta, AS, adalah bandara tersibuk di dunia berdasarkan penumpang pada tahun 2022, melayani lebih dari 107 juta penumpang."
+      },
+      {
+        "name": "Pelabuhan Rotterdam",
+        "score": 40,
+        "fact": "Pelabuhan Rotterdam di Belanda adalah pelabuhan tersibuk di Eropa, menampung lebih dari 14 juta TEU pada tahun 2022."
+      },
+      {
+        "name": "Pelabuhan Busan",
+        "score": 50,
+        "fact": "Pelabuhan Busan di Korea Selatan adalah pelabuhan tersibuk di Asia, menampung lebih dari 20 juta TEU pada tahun 2022."
+      },
+      {
+        "name": "Bandara Beijing Capital",
+        "score": 60,
+        "fact": "Bandara Beijing Capital di Tiongkok adalah bandara tersibuk di Asia, melayani lebih dari 100 juta penumpang pada tahun 2022."
+      },
+      {
+        "name": "Pelabuhan Los Angeles",
+        "score": 70,
+        "fact": "Pelabuhan Los Angeles di California, AS, adalah pelabuhan tersibuk di Amerika Serikat, menampung lebih dari 9,5 juta TEU pada tahun 2022."
+      },
+      {
+        "name": "Pelabuhan Dubai",
+        "score": 80,
+        "fact": "Pelabuhan Dubai di Uni Emirat Arab adalah pelabuhan tersibuk di Timur Tengah, menampung lebih dari 8 juta TEU pada tahun 2022."
+      },
+      {
+        "name": "Bandara Dubai International",
+        "score": 85,
+        "fact": "Bandara Dubai International di UAE adalah bandara tersibuk di Timur Tengah, melayani lebih dari 86 juta penumpang pada tahun 2022."
+      },
+      {
+        "name": "Bandara Tokyo Haneda",
+        "score": 92,
+        "fact": "Bandara Tokyo Haneda di Jepang adalah bandara tersibuk di Jepang, melayani lebih dari 70 juta penumpang pada tahun 2022."
+      },
+      {
+        "name": "Bandara Los Angeles International",
+        "score": 95,
+        "fact": "Bandara Los Angeles International (LAX) di AS adalah bandara tersibuk di Amerika Serikat, melayani lebih dari 88 juta penumpang pada tahun 2022."
+      },
+      {
+        "name": "Bandara London Heathrow",
+        "score": 98,
+        "fact": "Bandara London Heathrow di Inggris adalah bandara tersibuk di Eropa, melayani lebih dari 80 juta penumpang pada tahun 2022."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7xst8w-cli",
+    "lang": "id",
+    "theme": "sains",
+    "title": "Sebutkan Fakta menarik tentang paus dan mamalia laut dalam",
+    "hint": "Coba pikirkan makhluk laut yang besar, kecil, atau unik.",
+    "educationalNote": "Mempelajari paus dan mamalia laut membantu kita memahami ekosistem laut.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Paus Blue",
+        "score": 15,
+        "fact": "Paus blue adalah paus terbesar di dunia, bisa mencapai panjang lebih dari 30 meter."
+      },
+      {
+        "name": "Paus Humpback",
+        "score": 20,
+        "fact": "Paus humpback terkenal dengan lagu-lagu panjangnya yang bisa didengar di laut selama berjam-jam."
+      },
+      {
+        "name": "Orca",
+        "score": 25,
+        "fact": "Orca, atau paus pembunuh, sebenarnya adalah anggota keluarga paus, bukan kera laut."
+      },
+      {
+        "name": "Paus Sperm",
+        "score": 40,
+        "fact": "Paus sperma memiliki otak terbesar di antara semua mamalia, setara dengan ukuran otak manusia."
+      },
+      {
+        "name": "Paus Fin",
+        "score": 50,
+        "fact": "Paus fin, paus terbesar kedua setelah paus biru, memiliki sirip punggung yang sangat panjang."
+      },
+      {
+        "name": "Narwhal",
+        "score": 60,
+        "fact": "Narwhal, paus unik, memiliki tanduk panjang yang sebenarnya adalah gigi yang tumbuh melengkung."
+      },
+      {
+        "name": "Dugong",
+        "score": 70,
+        "fact": "Dugong, mamalia laut dalam, hidup di perairan hangat dan memakan rumput laut."
+      },
+      {
+        "name": "Manatee",
+        "score": 80,
+        "fact": "Manatee, juga dikenal sebagai 'kuda laut', memiliki tubuh besar dan bergerak perlahan di sungai."
+      },
+      {
+        "name": "Sea Otter",
+        "score": 85,
+        "fact": "Sea otter, mamalia laut, menggunakan batu untuk memecahkan kerang dan menjaga tubuhnya tetap hangat."
+      },
+      {
+        "name": "Paun Sapi",
+        "score": 92,
+        "fact": "Paun sapi, mamalia laut terbesar kedua, dapat menahan napas lebih dari 2 jam saat menyelam."
+      },
+      {
+        "name": "Sea Lion",
+        "score": 95,
+        "fact": "Sea lion, mamalia laut, dapat melompat hingga 10 meter di udara ketika berlari di darat."
+      },
+      {
+        "name": "Seal",
+        "score": 98,
+        "fact": "Seal, mamalia laut, memiliki kulit tipis dan dapat beradaptasi dengan suhu dingin di kutub."
+      }
+    ]
+  },
+  {
+    "id": "ai-auto-mx7xwime-4w9",
+    "lang": "id",
+    "theme": "sains",
+    "title": "Sebutkan Mikroorganisme penting yang memengaruhi kesehatan manusia",
+    "hint": "Coba pikirkan mikroorganisme yang sering muncul dalam berita kesehatan.",
+    "educationalNote": "Mikroorganisme, baik bakteri maupun virus, memainkan peran penting dalam kesehatan manusia, baik sebagai penyebab penyakit maupun sebagai bagian dari ekosistem tubuh.",
+    "createdBy": "Sonar AI Auto",
+    "answers": [
+      {
+        "name": "Escherichia coli",
+        "score": 15,
+        "fact": "Bakteri ini hidup di usus manusia dan dapat menyebabkan infeksi saluran kemih bila masuk ke luar usus."
+      },
+      {
+        "name": "Streptococcus pneumoniae",
+        "score": 20,
+        "fact": "Bakteri ini penyebab utama pneumonia pada anak dan dewasa."
+      },
+      {
+        "name": "Salmonella enterica",
+        "score": 28,
+        "fact": "Bakteri ini menyebabkan keracunan makanan melalui makanan yang terkontaminasi."
+      },
+      {
+        "name": "Mycobacterium tuberculosis",
+        "score": 40,
+        "fact": "Bakteri ini penyebab tuberkulosis, menular melalui udara ketika penderita batuk."
+      },
+      {
+        "name": "Influenza A virus",
+        "score": 50,
+        "fact": "Virus ini dapat berubah genetiknya sehingga setiap musim dapat menimbulkan wabah baru."
+      },
+      {
+        "name": "Rotavirus",
+        "score": 60,
+        "fact": "Virus ini paling sering menyebabkan diare berat pada bayi di seluruh dunia."
+      },
+      {
+        "name": "Bacillus anthracis",
+        "score": 70,
+        "fact": "Bakteri ini penyebab antraks, dapat menular melalui kulit, inhalasi, atau pencernaan."
+      },
+      {
+        "name": "Hepatitis B virus",
+        "score": 80,
+        "fact": "Virus ini menyerang hati dan dapat menular melalui darah atau hubungan seksual."
+      },
+      {
+        "name": "Coxiella burnetii",
+        "score": 85,
+        "fact": "Bakteri ini penyebab Q fever, menular lewat debu hewan ternak yang terinfeksi."
+      },
+      {
+        "name": "Zika virus",
+        "score": 92,
+        "fact": "Virus ini menular lewat gigitan nyamuk dan dapat menyebabkan cacat lahir pada janin."
+      },
+      {
+        "name": "Listeria monocytogenes",
+        "score": 95,
+        "fact": "Bakteri ini dapat menular lewat makanan yang terkontaminasi dan berbahaya bagi ibu hamil."
+      },
+      {
+        "name": "Bacillus cereus",
+        "score": 98,
+        "fact": "Bakteri ini menghasilkan racun yang menyebabkan diare atau keracunan makanan setelah makanan disimpan terlalu lama."
+      }
+    ]
+  }
+]

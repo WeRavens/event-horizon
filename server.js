@@ -23,16 +23,44 @@ const { SPACE_PACK_ID, SPACE_PACK_EN } = require("./data/space-pack");
 const { normalizeText, getTierInfo, matchCategoryAnswer } = require("./src/matcher");
 const ai = require("./src/ai");
 
-let sharedStorage = null;
-let runtimeData = { customCategories: [], aiLearnedAnswers: {} };
-if (hasPalungDir) {
-  sharedStorage = require(path.join(PALUNG_DIR, "storage.js"));
-  runtimeData = sharedStorage.load();
-  sharedStorage.initCloudAndHydrate(runtimeData);
-  console.log(`[shared-db] Connected to Palung.io (${sharedStorage.backend}) at ${PALUNG_DIR}`);
-} else {
-  console.warn("[shared-db] Palung.io directory not found; using in-memory custom categories.");
+const storagePath = hasPalungDir
+  ? path.join(PALUNG_DIR, "storage.js")
+  : path.join(__dirname, "src", "storage.js");
+const sharedStorage = require(storagePath);
+let runtimeData = sharedStorage.load();
+
+function seedCommunityMissionsIfNeeded(data) {
+  try {
+    const seedPath = path.join(__dirname, "data", "community-seed.json");
+    if (!fs.existsSync(seedPath)) return;
+    const seeds = JSON.parse(fs.readFileSync(seedPath, "utf8"));
+    if (!Array.isArray(seeds) || !seeds.length) return;
+    if (!Array.isArray(data.customCategories)) data.customCategories = [];
+    const seen = new Set(data.customCategories.map((c) => String(c.id)));
+    let added = 0;
+    for (const s of seeds) {
+      if (s && s.id && !seen.has(String(s.id))) {
+        seen.add(String(s.id));
+        data.customCategories.push(s);
+        added++;
+      }
+    }
+    if (added > 0) {
+      sharedStorage.save(data);
+      console.log(`[shared-db] Seeded ${added} community/AI missions from community-seed.json`);
+    }
+  } catch (err) {
+    console.warn("[shared-db] Seed warning:", err.message);
+  }
 }
+
+seedCommunityMissionsIfNeeded(runtimeData);
+sharedStorage.initCloudAndHydrate(runtimeData).then(() => {
+  seedCommunityMissionsIfNeeded(runtimeData);
+});
+console.log(
+  `[shared-db] Storage ready (${sharedStorage.backend}) via ${hasPalungDir ? PALUNG_DIR : "standalone+Turso"}`
+);
 
 const PORT = process.env.PORT || 3001;
 const app = express();
