@@ -870,7 +870,8 @@
         players: currentRoom.players,
         mode: "relay",
         phase: "playing",
-        activeTurnId
+        activeTurnId,
+        relayTurnsCompleted: payload.turnsCompleted || 0
       });
     }
   });

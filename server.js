@@ -689,6 +689,7 @@ function startSingularityRelay(room) {
     categoryIndex: 0,
     turnIndex: Math.floor(Math.random() * room.players.length),
     turnsCompleted: 0,
+    turnsOnCurrentCat: 0,
     usedWords: [],
     usedSet: new Set(),
     baseTurnSec: Math.min(25, Math.max(6, Number(room.settings.relayTurnTime) || 12))
@@ -723,15 +724,15 @@ function launchRelayTurn(room) {
   room.relay.turnIndex = activeIdx;
   const activePlayer = room.players[activeIdx];
 
-  // Rotate category every 4 successful passes if enabled
+  // Rotate category only after all alive players have had a turn on the current question!
   if (
     room.settings.relayRotateCat &&
-    room.relay.turnsCompleted > 0 &&
-    room.relay.turnsCompleted % 4 === 0 &&
+    room.relay.turnsOnCurrentCat >= alive.length &&
     room.categories.length > 1
   ) {
     room.relay.categoryIndex = (room.relay.categoryIndex + 1) % room.categories.length;
     room.currentCategory = room.categories[room.relay.categoryIndex];
+    room.relay.turnsOnCurrentCat = 0;
     room.relay.usedWords = [];
     room.relay.usedSet = new Set();
   }
@@ -806,6 +807,7 @@ function completeRelayPass(room, player, canonicalName, baseScore, fact) {
   room.relay.usedSet.add(norm);
   room.relay.usedWords.push(canonicalName);
   room.relay.turnsCompleted += 1;
+  room.relay.turnsOnCurrentCat = (room.relay.turnsOnCurrentCat || 0) + 1;
 
   const lang = room.settings.lang === "en" ? "en" : "id";
   const tier = getTierInfo(baseScore, lang);
@@ -848,6 +850,7 @@ function detonateRelayCore(room, player) {
   if (room.categories.length > 1) {
     room.relay.categoryIndex = (room.relay.categoryIndex + 1) % room.categories.length;
     room.currentCategory = room.categories[room.relay.categoryIndex];
+    room.relay.turnsOnCurrentCat = 0;
     room.relay.usedWords = [];
     room.relay.usedSet = new Set();
   }

@@ -329,7 +329,7 @@ window.PixiSpaceRenderer = class PixiSpaceRenderer {
     }
   }
 
-  syncState({ players = [], mode = "classic", phase = "launchpad", activeTurnId = null, roundsTotal = 5 } = {}) {
+  syncState({ players = [], mode = "classic", phase = "launchpad", activeTurnId = null, roundsTotal = 5, relayTurnsCompleted = 0 } = {}) {
     this.mode = mode;
     this.phase = phase;
     this.activeTurnId = activeTurnId;
@@ -412,7 +412,12 @@ window.PixiSpaceRenderer = class PixiSpaceRenderer {
       entry.tagEl.classList.toggle("hidden", phase === "launchpad" || Boolean(p.eliminated));
     });
 
-    this.targetAlt = players.length > 0 ? highestFrac : 0.48;
+    this.targetAlt =
+      mode === "relay" && phase === "playing"
+        ? Math.min(1, 0.05 + (Number(relayTurnsCompleted) || 0) / 10)
+        : players.length > 0
+        ? highestFrac
+        : 0.48;
     document.body.classList.toggle("crowd-compact", list.length >= 5);
     const showAsteroid = mode === "relay" && phase === "playing" && Boolean(activeTurnId);
     if (this.asteroidGroup) this.asteroidGroup.visible = showAsteroid;
