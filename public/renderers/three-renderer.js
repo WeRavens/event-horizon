@@ -35,12 +35,12 @@ window.ThreeSpaceRenderer = class ThreeSpaceRenderer {
 
   _getPresetColors(name) {
     if (name === "synthwave") {
-      return { bg: 0x090414, accentA: 0xff2a85, accentB: 0x22d3ee, nebA: 0xd946ef, nebB: 0x0ea5e9, planet: 0xa855f7 };
+      return { bg: 0x120624, accentA: 0xff2a85, accentB: 0x00f0ff, nebA: 0xff2a85, nebB: 0x00f0ff, planet: 0xc026d3 };
     }
     if (name === "astral") {
-      return { bg: 0x07060d, accentA: 0xfbbf24, accentB: 0xfef08a, nebA: 0xd97706, nebB: 0x6366f1, planet: 0xf59e0b };
+      return { bg: 0x0e0b1d, accentA: 0xfbbf24, accentB: 0x38bdf8, nebA: 0xf59e0b, nebB: 0x818cf8, planet: 0xfbbf24 };
     }
-    return { bg: 0x050814, accentA: 0x22d3ee, accentB: 0xf59e0b, nebA: 0x0ea5e9, nebB: 0x7c3aed, planet: 0x38bdf8 };
+    return { bg: 0x0b1026, accentA: 0x22d3ee, accentB: 0xffc83d, nebA: 0x00e5ff, nebB: 0xff4d9e, planet: 0x22d3ee };
   }
 
   _makeGlowTexture(innerRgba, midRgba, outerRgba) {
@@ -114,9 +114,11 @@ window.ThreeSpaceRenderer = class ThreeSpaceRenderer {
   _buildNebulaBackdrop() {
     this.nebulaGroup = new THREE.Group();
     const specs = [
-      { pos: [-14, 6, -42], scale: [36, 20, 1], color: 0x0ea5e9, op: 0.22 },
-      { pos: [14, -4, -48], scale: [38, 22, 1], color: 0x7c3aed, op: 0.24 },
-      { pos: [0, 8, -56], scale: [50, 26, 1], color: 0x1e1b4b, op: 0.34 }
+      { pos: [-16, 7, -42], scale: [38, 22, 1], color: 0x00e5ff, op: 0.34 },
+      { pos: [16, -3, -46], scale: [40, 24, 1], color: 0xff4d9e, op: 0.32 },
+      { pos: [0, 9, -54], scale: [48, 26, 1], color: 0x9d4edd, op: 0.36 },
+      { pos: [-9, -7, -40], scale: [30, 18, 1], color: 0x2ee59d, op: 0.22 },
+      { pos: [10, 8, -44], scale: [32, 18, 1], color: 0xffc83d, op: 0.22 }
     ];
     this.nebulaSprites = specs.map((s) => {
       const mat = new THREE.SpriteMaterial({
@@ -142,9 +144,11 @@ window.ThreeSpaceRenderer = class ThreeSpaceRenderer {
     const pos = new Float32Array(count * 3);
     const cols = new Float32Array(count * 3);
     const palette = [
-      new THREE.Color(0xe2e8f0),
-      new THREE.Color(0x38bdf8),
-      new THREE.Color(0xfde68a),
+      new THREE.Color(0xffffff),
+      new THREE.Color(0x22d3ee),
+      new THREE.Color(0xffc83d),
+      new THREE.Color(0xff4d9e),
+      new THREE.Color(0x2ee59d),
       new THREE.Color(0xc084fc)
     ];
 
@@ -152,7 +156,7 @@ window.ThreeSpaceRenderer = class ThreeSpaceRenderer {
       pos[i * 3] = (Math.random() - 0.5) * 62;
       pos[i * 3 + 1] = (Math.random() - 0.5) * 38;
       pos[i * 3 + 2] = (Math.random() - 0.5) * 90 - 25;
-      const c = palette[i % 9 === 0 ? 1 : i % 13 === 0 ? 2 : i % 17 === 0 ? 3 : 0];
+      const c = palette[i % palette.length];
       cols[i * 3] = c.r;
       cols[i * 3 + 1] = c.g;
       cols[i * 3 + 2] = c.b;
@@ -163,11 +167,11 @@ window.ThreeSpaceRenderer = class ThreeSpaceRenderer {
     this.starPoints = new THREE.Points(
       geo,
       new THREE.PointsMaterial({
-        size: 0.24,
+        size: 0.32,
         map: this.cyanGlowTex,
         vertexColors: true,
         transparent: true,
-        opacity: 0.9,
+        opacity: 0.95,
         blending: THREE.AdditiveBlending,
         depthWrite: false
       })
@@ -231,14 +235,14 @@ window.ThreeSpaceRenderer = class ThreeSpaceRenderer {
     this.planetHalo.scale.set(17, 17, 1);
     this.destGroup.add(this.planetHalo);
 
-    // Tilted planetary ring (static/serene)
+    // Tilted planetary ring (colorful double ring!)
     this.planetRing = new THREE.Mesh(
-      new THREE.RingGeometry(6.8, 9.2, 64),
+      new THREE.RingGeometry(6.6, 8.8, 64),
       new THREE.MeshBasicMaterial({
-        color: 0xfde68a,
+        color: 0xffc83d,
         side: THREE.DoubleSide,
         transparent: true,
-        opacity: 0.35,
+        opacity: 0.52,
         blending: THREE.AdditiveBlending
       })
     );
@@ -246,19 +250,72 @@ window.ThreeSpaceRenderer = class ThreeSpaceRenderer {
     this.planetRing.rotation.y = 0.22;
     this.destGroup.add(this.planetRing);
 
-    // Subtle straight racing lane guide lines on the cosmic floor
+    const outerRing = new THREE.Mesh(
+      new THREE.RingGeometry(9.2, 10.2, 64),
+      new THREE.MeshBasicMaterial({
+        color: 0xff4d9e,
+        side: THREE.DoubleSide,
+        transparent: true,
+        opacity: 0.38,
+        blending: THREE.AdditiveBlending
+      })
+    );
+    outerRing.rotation.x = Math.PI * 0.42;
+    outerRing.rotation.y = 0.22;
+    this.destGroup.add(outerRing);
+
+    // Playful companion moons (Coral & Mint)
+    const moonCoral = new THREE.Mesh(
+      new THREE.SphereGeometry(1.65, 24, 24),
+      new THREE.MeshStandardMaterial({ color: 0xff6b9d, emissive: 0xff2a85, emissiveIntensity: 0.3, roughness: 0.4 })
+    );
+    moonCoral.position.set(-13.5, 4.5, 4);
+    const moonMint = new THREE.Mesh(
+      new THREE.SphereGeometry(1.2, 24, 24),
+      new THREE.MeshStandardMaterial({ color: 0x2ee59d, emissive: 0x10b981, emissiveIntensity: 0.3, roughness: 0.4 })
+    );
+    moonMint.position.set(13.0, -2.5, 6);
+    this.destGroup.add(moonCoral, moonMint);
+
+    // Floating colorful low-poly cosmic crystals along the race sides
+    this.playfulProps = [];
+    const propColors = [0x22d3ee, 0xff4d9e, 0xffc83d, 0x2ee59d, 0xa855f7];
+    for (let i = 0; i < 14; i++) {
+      const side = i % 2 === 0 ? -1 : 1;
+      const col = propColors[i % propColors.length];
+      const geo = i % 3 === 0 ? new THREE.OctahedronGeometry(0.48, 0) : new THREE.IcosahedronGeometry(0.42, 0);
+      const mat = new THREE.MeshStandardMaterial({
+        color: col,
+        emissive: col,
+        emissiveIntensity: 0.45,
+        roughness: 0.25,
+        metalness: 0.35
+      });
+      const mesh = new THREE.Mesh(geo, mat);
+      const baseY = -0.8 + Math.random() * 4.5;
+      mesh.position.set(
+        side * (7.2 + Math.random() * 5.8),
+        baseY,
+        4 - i * 2.3
+      );
+      this.scene.add(mesh);
+      this.playfulProps.push({ mesh, baseY, phase: i * 0.9 });
+    }
+
+    // Cheerful colorful racing lane guide lines
     this.laneGuides = new THREE.Group();
-    for (let lx = -6; lx <= 6; lx += 3) {
+    const laneCols = [0x22d3ee, 0xa855f7, 0x2ee59d, 0xffc83d, 0xff4d9e];
+    [-6, -3, 0, 3, 6].forEach((lx, idx) => {
       const lGeo = new THREE.BufferGeometry().setFromPoints([
         new THREE.Vector3(lx, -1.2, 8),
         new THREE.Vector3(lx, -1.2, -30)
       ]);
       const line = new THREE.Line(
         lGeo,
-        new THREE.LineBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.14 })
+        new THREE.LineBasicMaterial({ color: laneCols[idx % laneCols.length], transparent: true, opacity: 0.24 })
       );
       this.laneGuides.add(line);
-    }
+    });
     this.scene.add(this.destGroup, this.laneGuides);
   }
 
@@ -605,7 +662,9 @@ window.ThreeSpaceRenderer = class ThreeSpaceRenderer {
     this.fovKick = 5.5;
     const entry = this.shipMap.get(playerId);
     const pos = entry ? entry.mesh.position.clone() : new THREE.Vector3(0, 0, -2);
-    this._spawn3DBurst(pos, color, 34, false);
+    this._spawn3DBurst(pos, color, 26, false);
+    this._spawn3DBurst(pos, "#ff4d9e", 14, false);
+    this._spawn3DBurst(pos, "#ffc83d", 14, false);
   }
 
   triggerExplosion(playerId) {
@@ -660,6 +719,13 @@ window.ThreeSpaceRenderer = class ThreeSpaceRenderer {
     if (Math.abs(this.camera.fov - desiredFov) > 0.05) {
       this.camera.fov = desiredFov;
       this.camera.updateProjectionMatrix();
+    }
+
+    // Gentle floating animation for colorful cosmic crystals
+    if (this.playfulProps) {
+      for (const prop of this.playfulProps) {
+        prop.mesh.position.y = prop.baseY + Math.sin(tSec * 1.1 + prop.phase) * 0.28;
+      }
     }
 
     // Gentle starfield forward travel (speeds up during Hyperjump!)
