@@ -1,0 +1,14 @@
+{
+  "name": "event-horizon-game",
+  "version": "1.0.0",
+  "description": "EVENT HORIZON — Cosmic Multiplayer Rarity & Survival Trivia Game with 3D Three.js, 2D PixiJS & Lite Engine Switcher",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  }
+}

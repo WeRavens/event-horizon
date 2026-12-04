@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>EVENT HORIZON — Cosmic Rarity &amp; Survival Trivia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <!-- Graphics Engines (Hot-Swappable via SpaceEngine Switcher) -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/pixi.js@7.4.2/dist/pixi.min.js"></script>
+  <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+  <!-- Live Triple-Engine Background Canvas Layer -->
+  <div id="bg-stage" aria-hidden="true"></div>
+
+  <!-- Projected Razor-Sharp Ship Telemetry & Live Typing Bubbles Layer -->
+  <div id="ship-overlay-layer" aria-hidden="true"></div>
+
+  <!-- Urgent Red Singularity Vignette -->
+  <div id="urgent-vignette" class="urgent-vignette"></div>
+
+  <!-- Toast Notifications -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Main HUD Shell -->
+  <div class="hud-shell">
+    <!-- TOP TELEMETRY BAR -->
+    <header class="topbar">
+      <div class="brand-cluster interactive">
+        <span class="brand-beacon"></span>
+        <span class="brand-title">EVENT HORIZON</span>
+        <span id="room-code-chip" class="room-chip hidden">
+          <span id="room-code-text">----</span>
+        </span>
+      </div>
+
+      <div class="top-controls">
+        <button id="btn-engine-switch" class="hud-pill engine-pill interactive" title="Ganti Mesin Grafis (3D / 2D / Lite)">
+          🌌 3D Space
+        </button>
+        <button id="btn-style-switch" class="hud-pill interactive" title="Ganti Atmosfer Visual (Nebula / Synthwave / Astral)">
+          🎨 Nebula
+        </button>
+        <button id="btn-lang-switch" class="hud-pill interactive" title="Switch Language (ID / EN)">
+          🇮🇩 ID
+        </button>
+        <button id="btn-audio-toggle" class="hud-pill icon-only interactive" title="Audio On/Off">
+          🔊
+        </button>
+        <button id="btn-leave-room" class="hud-pill danger-pill hidden interactive">
+          Keluar
+        </button>
+      </div>
+    </header>
+
+    <!-- CENTER VIEWPORT -->
+    <main class="main-stage">
+      <!-- ================================================================ -->
+      <!-- VIEW 1: LAUNCHPAD (HOME)                                         -->
+      <!-- ================================================================ -->
+      <section id="view-launchpad" class="launchpad-wrap interactive">
+        <div class="launchpad-card">
+          <div class="eyebrow">COSMIC MULTIPLAYER TRIVIA</div>
+          <h1 class="hero-title">EVENT HORIZON</h1>
+          <p class="hero-sub" data-i18n="subtitle">
+            Jawaban langka mendorongmu ke orbit aman. Jawaban pasaran menyeretmu ke Lubang Hitam.
+          </p>
+
+          <label class="field-label" for="input-callsign" data-i18n="callsignLabel">Callsign Pilot</label>
+          <input id="input-callsign" class="hud-input" type="text" maxlength="16" placeholder="NOVA-01" />
+
+          <div class="picker-header">
+            <span class="field-label" data-i18n="shipLabel">Pilih Pesawat &amp; Warna</span>
+            <div class="color-dots" id="color-picker">
+              <button type="button" class="color-dot active" data-color="#22d3ee" style="--c:#22d3ee"></button>
+              <button type="button" class="color-dot" data-color="#f59e0b" style="--c:#f59e0b"></button>
+              <button type="button" class="color-dot" data-color="#a855f7" style="--c:#a855f7"></button>
+              <button type="button" class="color-dot" data-color="#10b981" style="--c:#10b981"></button>
+              <button type="button" class="color-dot" data-color="#f43f5e" style="--c:#f43f5e"></button>
+            </div>
+          </div>
+
+          <div class="ship-grid" id="ship-picker">
+            <button type="button" class="ship-card active" data-ship="interceptor">
+              <svg viewBox="0 0 36 36" width="28" height="28"><path d="M18 3 L30 29 L18 23 L6 29 Z" fill="currentColor"/><circle cx="18" cy="15" r="3" fill="#fff"/></svg>
+              <span>Interceptor</span>
+            </button>
+            <button type="button" class="ship-card" data-ship="saucer">
+              <svg viewBox="0 0 36 36" width="28" height="28"><ellipse cx="18" cy="20" rx="14" ry="6" fill="currentColor"/><path d="M11 18 A7 7 0 0 1 25 18 Z" fill="#fff"/></svg>
+              <span>Saucer</span>
+            </button>
+            <button type="button" class="ship-card" data-ship="orbiter">
+              <svg viewBox="0 0 36 36" width="28" height="28"><rect x="3" y="13" width="9" height="10" rx="2" fill="currentColor"/><rect x="24" y="13" width="9" height="10" rx="2" fill="currentColor"/><rect x="13" y="10" width="10" height="16" rx="3" fill="#fff"/></svg>
+              <span>Orbiter</span>
+            </button>
+            <button type="button" class="ship-card" data-ship="comet">
+              <svg viewBox="0 0 36 36" width="28" height="28"><polygon points="18,3 28,18 18,33 8,18" fill="currentColor"/><circle cx="18" cy="14" r="3.5" fill="#fff"/></svg>
+              <span>Comet</span>
+            </button>
+          </div>
+
+          <!-- Instant Wow Quick Play -->
+          <button type="button" id="btn-quick-solo" class="btn-hero-glow" data-i18n="quickSolo">
+            🚀 Main Cepat (vs Bot)
+          </button>
+
+          <div class="action-split">
+            <button type="button" id="btn-create-room" class="btn-primary" data-i18n="createMission">Buat Misi</button>
+            <div class="join-inline">
+              <input id="input-join-code" class="hud-input compact" type="text" maxlength="4" placeholder="KODE" />
+              <button type="button" id="btn-join-room" class="btn-secondary" data-i18n="joinMission">Gabung</button>
+            </div>
+          </div>
+
+          <!-- Public Fleet Radar -->
+          <div class="radar-panel">
+            <div class="radar-head">
+              <span class="field-label" style="margin:0" data-i18n="publicRadar">Radar Armada Publik</span>
+              <span id="public-count-badge" class="mono-badge">0</span>
+            </div>
+            <div id="public-rooms-list" class="public-rooms-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================ -->
+      <!-- VIEW 2: BRIEFING DECK (LOBBY)                                    -->
+      <!-- ================================================================ -->
+      <section id="view-lobby" class="lobby-grid hidden interactive">
+        <!-- Left: Crew Manifest -->
+        <div class="glass-panel crew-panel">
+          <div class="panel-header">
+            <div>
+              <div class="eyebrow" data-i18n="crewManifest">Daftar Kru Armada</div>
+              <div class="code-display-row">
+                <span id="lobby-code" class="big-code">----</span>
+                <button type="button" id="btn-copy-code" class="mini-btn" data-i18n="copyCode">Salin</button>
+              </div>
+            </div>
+            <button type="button" id="btn-add-bot" class="mini-btn accent hidden" data-i18n="addBot">
+              + Tambah Bot Pilot
+            </button>
+          </div>
+
+          <div id="crew-list" class="crew-list"></div>
+
+          <div class="crew-footer">
+            <button type="button" id="btn-toggle-ready" class="btn-secondary full" data-i18n="readyBtn">
+              Siap Meluncur
+            </button>
+            <button type="button" id="btn-launch-mission" class="btn-hero-glow hidden" data-i18n="launchBtn">
+              🚀 Luncurkan Misi
+            </button>
+            <div id="lobby-wait-note" class="wait-note hidden" data-i18n="waitingHost">
+              Menunggu Komandan meluncurkan misi...
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: 3-Tab Mission Config -->
+        <div class="glass-panel config-panel">
+          <div class="panel-header" style="margin-bottom:12px">
+            <div class="eyebrow" data-i18n="missionBriefing">Konfigurasi Misi</div>
+            <div class="tab-bar" id="config-tabs">
+              <button type="button" class="tab-btn active" data-tab="mission" data-i18n="tabMission">Misi</button>
+              <button type="button" class="tab-btn" data-tab="topics" data-i18n="tabTopics">Topik &amp; AI</button>
+              <button type="button" class="tab-btn" data-tab="access" data-i18n="tabAccess">Akses</button>
+            </div>
+          </div>
+
+          <!-- TAB 1: MODE & PARAMETERS -->
+          <div id="tab-mission" class="tab-pane">
+            <div class="mode-cards" id="mode-selector">
+              <button type="button" class="mode-card active" data-mode="classic">
+                <div class="mode-icon">🌌</div>
+                <div>
+                  <div class="mode-name" data-i18n="modeClassic">Orbit Classic</div>
+                  <div class="mode-desc" data-i18n="modeClassicDesc">Kuis kelangkaan — makin langka, makin tinggi dorongan Warp!</div>
+                </div>
+              </button>
+              <button type="button" class="mode-card" data-mode="relay">
+                <div class="mode-icon">💥</div>
+                <div>
+                  <div class="mode-name" data-i18n="modeRelay">Singularity Relay</div>
+                  <div class="mode-desc" data-i18n="modeRelayDesc">Survival estafet nyawa! Oper Inti Plasma sebelum meledak.</div>
+                </div>
+              </button>
+              <button type="button" class="mode-card" data-mode="coop">
+                <div class="mode-icon">🛡️</div>
+                <div>
+                  <div class="mode-name" data-i18n="modeCoop">Co-op Escape</div>
+                  <div class="mode-desc" data-i18n="modeCoopDesc">Gabungkan daya dorong seluruh kru agar lolos dari gravitasi.</div>
+                </div>
+              </button>
+            </div>
+
+            <!-- Classic / Co-op Settings -->
+            <div id="settings-classic-box" class="settings-grid">
+              <div class="setting-field">
+                <label class="field-label" data-i18n="roundsLabel">Jumlah Ronde</label>
+                <div class="stepper">
+                  <button type="button" data-step="roundsTotal" data-delta="-1">−</button>
+                  <span id="val-roundsTotal" class="mono-val">5</span>
+                  <button type="button" data-step="roundsTotal" data-delta="1">+</button>
+                </div>
+              </div>
+              <div class="setting-field">
+                <label class="field-label" data-i18n="durationLabel">Waktu / Ronde (dtk)</label>
+                <div class="stepper">
+                  <button type="button" data-step="roundDuration" data-delta="-2">−</button>
+                  <span id="val-roundDuration" class="mono-val">18</span>
+                  <button type="button" data-step="roundDuration" data-delta="2">+</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Relay Survival Settings -->
+            <div id="settings-relay-box" class="settings-grid hidden">
+              <div class="setting-field">
+                <label class="field-label" data-i18n="relayLivesLabel">Nyawa Awal (Hati)</label>
+                <div class="stepper">
+                  <button type="button" data-step="relayLives" data-delta="-1">−</button>
+                  <span id="val-relayLives" class="mono-val">2</span>
+                  <button type="button" data-step="relayLives" data-delta="1">+</button>
+                </div>
+              </div>
+              <div class="setting-field">
+                <label class="field-label" data-i18n="relayTurnLabel">Waktu Giliran (dtk)</label>
+                <div class="stepper">
+                  <button type="button" data-step="relayTurnTime" data-delta="-1">−</button>
+                  <span id="val-relayTurnTime" class="mono-val">12</span>
+                  <button type="button" data-step="relayTurnTime" data-delta="1">+</button>
+                </div>
+              </div>
+              <label class="check-row span-2">
+                <input type="checkbox" id="chk-relay-speedup" checked />
+                <span data-i18n="relaySpeedUp">Percepat timer tiap estafet</span>
+              </label>
+              <label class="check-row span-2">
+                <input type="checkbox" id="chk-relay-rotate" checked />
+                <span data-i18n="relayRotateCat">Ganti soal otomatis tiap 4 operan</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- TAB 2: TOPICS & SPOILER-FREE AI MISSION CREATOR -->
+          <div id="tab-topics" class="tab-pane hidden">
+            <div class="chip-grid" id="theme-chips">
+              <button type="button" class="topic-chip active" data-theme="all">🌍 Semua</button>
+              <button type="button" class="topic-chip" data-theme="space">🪐 Antariksa</button>
+              <button type="button" class="topic-chip" data-theme="science">🧬 Sains</button>
+              <button type="button" class="topic-chip" data-theme="geography">🗺️ Geografi</button>
+              <button type="button" class="topic-chip" data-theme="culture">🎭 Budaya</button>
+              <button type="button" class="topic-chip" data-theme="general">💡 Umum</button>
+            </div>
+
+            <div class="ai-creator-box">
+              <div class="field-label" data-i18n="aiCreatorTitle">✨ Buat Misi Rahasia AI (Tanpa Spoiler)</div>
+              <div class="ai-input-row">
+                <input id="input-ai-topic" class="hud-input compact" type="text" maxlength="70" placeholder="Ketik topik bebas..." />
+                <button type="button" id="btn-generate-ai" class="btn-primary compact" data-i18n="aiCreatorBtn">Buat Misi AI</button>
+              </div>
+              <div id="pinned-missions-list" class="pinned-list"></div>
+            </div>
+
+            <div class="saved-missions-box">
+              <div class="radar-head" style="margin-bottom:6px">
+                <span class="field-label" style="margin:0">📚 Misi AI &amp; Komunitas Tersimpan</span>
+                <span id="saved-missions-count" class="mono-badge">0</span>
+              </div>
+              <div id="saved-missions-list" class="saved-missions-list"></div>
+            </div>
+          </div>
+
+          <!-- TAB 3: ACCESS & LANGUAGE -->
+          <div id="tab-access" class="tab-pane hidden">
+            <div class="access-row">
+              <div>
+                <div class="mode-name">Bahasa Soal / Question Language</div>
+                <div class="mode-desc">Tentukan bank soal Indonesia atau Internasional (English).</div>
+              </div>
+              <div class="seg-group" id="room-lang-seg">
+                <button type="button" class="seg-btn active" data-rlang="id">🇮🇩 ID</button>
+                <button type="button" class="seg-btn" data-rlang="en">🇬🇧 EN</button>
+              </div>
+            </div>
+            <div class="access-row">
+              <div>
+                <div class="mode-name">Visibilitas Armada</div>
+                <div class="mode-desc">Publik muncul di Radar Beranda; Privat hanya lewat kode.</div>
+              </div>
+              <div class="seg-group" id="room-vis-seg">
+                <button type="button" class="seg-btn active" data-vis="public">🌐 Publik</button>
+                <button type="button" class="seg-btn" data-vis="private">🔒 Privat</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================ -->
+      <!-- VIEW 3: COCKPIT ARENA (IN-GAME — 75% OPEN SPACE CANVAS)          -->
+      <!-- ================================================================ -->
+      <section id="view-arena" class="arena-shell hidden">
+        <!-- Floating Question HUD (Top Center) -->
+        <div class="prompt-hud interactive">
+          <div class="prompt-top">
+            <span id="arena-meta" class="mono-tag">RONDE 01 / 05 • SPACE</span>
+            <span id="arena-turn-badge" class="turn-badge hidden">GILIRAN: NOVA-01</span>
+            <span id="arena-timer-text" class="timer-mono">00:18</span>
+          </div>
+          <h2 id="arena-question" class="prompt-question">Memuat koordinat misi...</h2>
+          <p id="arena-hint" class="prompt-hint"></p>
+
+          <!-- Co-op Hull Integrity Bar -->
+          <div id="coop-hull-wrap" class="coop-hull-wrap hidden">
+            <span data-i18n="hullLabel">INTEGRITAS LAMBUNG</span>
+            <div class="hull-track"><div id="coop-hull-fill" class="hull-fill" style="width:100%"></div></div>
+            <span id="coop-hull-pct" class="mono-tag">100%</span>
+          </div>
+
+          <!-- Countdown Bar -->
+          <div class="timer-track">
+            <div id="arena-timer-bar" class="timer-bar"></div>
+          </div>
+
+          <!-- Used Words Strip (Singularity Relay) -->
+          <div id="relay-used-strip" class="used-strip hidden"></div>
+        </div>
+
+        <!-- Bottom Ergonomic Command Dock -->
+        <div id="command-dock" class="command-dock interactive">
+          <div class="emote-strip" id="emote-strip">
+            <button type="button" class="emote-btn" data-emote="🚀">🚀</button>
+            <button type="button" class="emote-btn" data-emote="🔥">🔥</button>
+            <button type="button" class="emote-btn" data-emote="🧠">🧠</button>
+            <button type="button" class="emote-btn" data-emote="😱">😱</button>
+            <button type="button" class="emote-btn" data-emote="💥">💥</button>
+          </div>
+          <div id="answer-status-line" class="answer-status hidden"></div>
+          <form id="answer-form" class="answer-bar">
+            <input id="input-answer" type="text" autocomplete="off" maxlength="64" placeholder="Ketik jawaban paling langka..." />
+            <button type="submit" id="btn-submit-answer" data-i18n="submitBtn">Kirim</button>
+          </form>
+        </div>
+
+        <!-- Non-Blocking Inline Round Debrief Dock (Replaces Center Popup!) -->
+        <div id="debrief-dock" class="debrief-dock hidden interactive">
+          <div id="debrief-coop-banner" class="coop-banner compact hidden"></div>
+          <div id="debrief-rarest-box" class="debrief-rarest-inline hidden">
+            <div class="debrief-rarest-head">
+              <span class="rarest-star">★</span>
+              <span id="debrief-rarest-word" class="debrief-word">Titan</span>
+              <span id="debrief-rarest-badge" class="tier-pill">SINGULARITAS +94</span>
+            </div>
+            <p id="debrief-rarest-fact" class="debrief-fact-inline"></p>
+          </div>
+          <div id="debrief-entries" class="debrief-chips-row"></div>
+          <div class="timer-track" style="margin-top:8px">
+            <div id="debrief-next-bar" class="timer-bar"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ==================================================================== -->
+  <!-- OVERLAY MODAL: GALACTIC VICTORY PODIUM                               -->
+  <!-- ==================================================================== -->
+  <div id="modal-podium" class="modal-backdrop hidden">
+    <div class="modal-card podium-card interactive">
+      <div class="eyebrow" id="podium-subtitle">MISI SELESAI</div>
+      <h2 class="modal-title" data-i18n="podiumTitle">Podium Galaksi</h2>
+      <div id="podium-standings" class="podium-list"></div>
+      <div class="podium-actions">
+        <button type="button" id="btn-rematch" class="btn-hero-glow hidden" data-i18n="rematchBtn">
+          Kembali ke Hangar
+        </button>
+        <button type="button" id="btn-podium-leave" class="btn-secondary" data-i18n="leaveBtn">
+          Keluar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modules -->
+  <script src="/i18n.js"></script>
+  <script src="/audio.js"></script>
+  <script src="/renderers/three-renderer.js"></script>
+  <script src="/renderers/pixi-renderer.js"></script>
+  <script src="/renderers/lite-renderer.js"></script>
+  <script src="/renderers/renderer-manager.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
