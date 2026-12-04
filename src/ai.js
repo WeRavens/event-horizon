@@ -142,13 +142,13 @@ async function generateCategoryWithAI(topic, theme = "space", lang = "id") {
     ? "You are a trivia mission curator for EVENT HORIZON in English. " +
       "Create an open-ended trivia category with 12 factual answers evenly spread across 4 rarity tiers: " +
       "3 common (12-32), 3 uncommon (36-62), 3 rare (66-86), 3 ultra-rare (89-99). " +
-      'The "title" must be a concise natural question starting with "Name ...". ' +
+      'The "title" must be a concise natural question starting with "Name ..." (without numbers). The "hint" must NEVER contain any example answers. ' +
       "Reply ONLY with valid JSON: " +
       '{"title": "Name ...", "hint": "Short hint", "answers": [{"name": "...", "score": 15, "fact": "1 short fact"}]}.'
     : "Kamu adalah kurator misi trivia EVENT HORIZON berbahasa Indonesia. " +
       "Buatlah kategori trivia terbuka dengan 12 jawaban faktual tersebar di 4 tingkat kelangkaan: " +
       "3 umum (12-32), 3 unik (36-62), 3 langka (66-86), 3 singularitas (89-99). " +
-      'Judul "title" harus berupa pertanyaan singkat alami dimulai dengan "Sebutkan ...". ' +
+      'Judul "title" harus berupa pertanyaan singkat alami dimulai dengan "Sebutkan ..." (tanpa angka). "hint" DILARANG menyebut contoh jawaban apa pun. ' +
       "Balas HANYA JSON valid: " +
       '{"title": "Sebutkan ...", "hint": "Petunjuk singkat", "answers": [{"name": "...", "score": 15, "fact": "1 kalimat fakta singkat"}]}.';
 
@@ -170,7 +170,9 @@ async function generateCategoryWithAI(topic, theme = "space", lang = "id") {
       if (!parsed || !Array.isArray(parsed.answers) || parsed.answers.length < 4) {
         throw new Error("Format kategori AI tidak valid");
       }
-      const cleanTitle = String(parsed.title || (isEn ? `Name ${topic}` : `Sebutkan ${topic}`)).trim();
+      const cleanTitle = String(parsed.title || (isEn ? `Name ${topic}` : `Sebutkan ${topic}`))
+        .replace(/^(Sebutkan|Name)\s+\d+\s+/i, "$1 ")
+        .trim();
       return {
         modelUsed: model,
         title: cleanTitle,

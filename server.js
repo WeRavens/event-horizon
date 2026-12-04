@@ -68,6 +68,26 @@ function mapThemeBucket(rawTheme) {
   return "general";
 }
 
+function sanitizeCategoryPresentation(cat, mergedAnswers, isEn) {
+  const cleanTitle = String(cat.title || "")
+    .replace(/^(Sebutkan|Name)\s+\d+\s+/i, "$1 ")
+    .trim();
+  let cleanHint = String(cat.hint || "").trim();
+  if (cleanHint) {
+    const paddedHint = ` ${normalizeText(cleanHint)} `;
+    const hasLeak = mergedAnswers.some((a) => {
+      const an = normalizeText(a && a.name);
+      return an.length >= 4 && paddedHint.includes(` ${an} `);
+    });
+    if (hasLeak) {
+      cleanHint = isEn
+        ? "Pick the rarest valid answer you know!"
+        : "Cari jawaban paling unik & langka yang valid!";
+    }
+  }
+  return { title: cleanTitle, hint: cleanHint };
+}
+
 function getAllCategories(lang = "id") {
   refreshSharedDbIfNeeded();
   const isEn = lang === "en";
@@ -89,8 +109,11 @@ function getAllCategories(lang = "id") {
         }
       }
     }
+    const { title, hint } = sanitizeCategoryPresentation(c, mergedAnswers, isEn);
     return {
       ...c,
+      title,
+      hint,
       answers: mergedAnswers,
       themeBucket: mapThemeBucket(c.theme)
     };

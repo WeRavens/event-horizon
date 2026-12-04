@@ -5,9 +5,9 @@
 const SPACE_PACK_ID = [
   {
     id: "space-moons-id",
-    title: "Sebutkan nama bulan (satelit alami) di Tata Surya!",
+    title: "Sebutkan nama satelit alami di Tata Surya!",
     theme: "space",
-    hint: "Dari Bulan milik Bumi hingga satelit es Jupiter, Saturnus, Uranus, atau Neptunus.",
+    hint: "Satelit alami yang mengorbit planet-planet maupun planet katai di Tata Surya.",
     answers: [
       { name: "Bulan", aliases: ["moon", "luna"], score: 10, fact: "Satu-satunya benda langit selain Bumi yang pernah dipijak langsung oleh manusia." },
       { name: "Titan", aliases: [], score: 34, fact: "Bulan terbesar Saturnus yang memiliki atmosfer tebal dan danau metana cair." },
@@ -29,7 +29,7 @@ const SPACE_PACK_ID = [
     id: "space-phenomena-id",
     title: "Sebutkan benda atau fenomena luar angkasa!",
     theme: "space",
-    hint: "Dari planet dan bintang hingga objek ekstrem seperti pulsar atau nebula.",
+    hint: "Benda langit maupun peristiwa kosmik yang terjadi di alam semesta.",
     answers: [
       { name: "Lubang Hitam", aliases: ["black hole", "blackhole"], score: 12, fact: "Gravitasinya begitu kuat sehingga cahaya pun tidak dapat lolos melewati event horizon." },
       { name: "Bintang", aliases: ["star", "matahari"], score: 10, fact: "Diperkirakan terdapat lebih dari 200 miliar triliun bintang di alam semesta teramati." },
