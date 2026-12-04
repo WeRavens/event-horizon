@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#132247"/>
+      <stop offset="65%" stop-color="#070c1b"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="planet" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="55%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </radialGradient>
+    <linearGradient id="ship" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Stars -->
+  <circle cx="96" cy="112" r="4" fill="#e2e8f0" opacity="0.8"/>
+  <circle cx="406" cy="96" r="5" fill="#fde68a" opacity="0.9"/>
+  <circle cx="118" cy="396" r="3.5" fill="#22d3ee" opacity="0.85"/>
+  <circle cx="418" cy="382" r="4" fill="#a855f7" opacity="0.8"/>
+  <circle cx="256" cy="70" r="3" fill="#ffffff" opacity="0.7"/>
+  <!-- Planet -->
+  <circle cx="272" cy="256" r="118" fill="url(#planet)"/>
+  <!-- Planetary Ring -->
+  <ellipse cx="272" cy="256" rx="206" ry="54" transform="rotate(-18 272 256)" fill="none" stroke="url(#ring)" stroke-width="16" stroke-linecap="round"/>
+  <!-- Hyperjump Rocket Trail -->
+  <path d="M88 332 L212 222" stroke="#f59e0b" stroke-width="10" stroke-linecap="round" opacity="0.85"/>
+  <path d="M104 352 L198 268" stroke="#22d3ee" stroke-width="6" stroke-linecap="round" opacity="0.75"/>
+  <!-- Sleek Delta Starship -->
+  <g transform="translate(232 204) rotate(42)">
+    <path d="M0 -56 L36 34 L0 16 L-36 34 Z" fill="url(#ship)"/>
+    <circle cx="0" cy="-12" r="9" fill="#050814"/>
+    <circle cx="0" cy="-12" r="5" fill="#fde68a"/>
+  </g>
+</svg>

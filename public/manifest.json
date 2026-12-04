@@ -1,0 +1,24 @@
+{
+  "name": "EVENT HORIZON — Galaxy Rarity & Survival Trivia",
+  "short_name": "EVENT HORIZON",
+  "description": "Game kuis trivia kelangkaan multiplayer bertema luar angkasa. Jawaban langka memicu Hyperjump menuju Galaksi Baru!",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#050814",
+  "theme_color": "#050814",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
