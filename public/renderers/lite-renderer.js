@@ -41,22 +41,27 @@ window.LiteSpaceRenderer = class LiteSpaceRenderer {
     const isPortrait = w < 640;
     const isKbOpen = document.body.classList.contains("kb-open");
 
-    const topSafe = vvTop + (isKbOpen ? 102 : isPortrait ? 168 : 138);
-    const botSafe = vvTop + h - (isKbOpen ? 76 : isPortrait ? 132 : 116);
-    const laneTop = topSafe + 24;
-    const laneH = Math.max(85, botSafe - laneTop);
+    const promptEl = document.querySelector(".prompt-hud");
+    const promptBottom = promptEl ? promptEl.getBoundingClientRect().bottom : 0;
+    const minPromptClear = promptBottom > 0 ? promptBottom + 42 : vvTop + (isKbOpen ? 120 : isPortrait ? 185 : 165);
+    const topSafe = Math.max(vvTop + (isKbOpen ? 108 : 152), minPromptClear);
+    const bottomDock = document.querySelector("#debrief-dock:not(.hidden), #command-dock:not(.hidden)");
+    const dockTop = bottomDock ? bottomDock.getBoundingClientRect().top : 0;
+    const fallbackBot = vvTop + vvH - (isKbOpen ? 82 : isPortrait ? 142 : 122);
+    const botSafe = dockTop > 0 ? Math.min(fallbackBot, dockTop - 26) : fallbackBot;
+    const climbSpan = Math.max(75, botSafe - topSafe);
+    const laneLeft = isPortrait ? 52 : Math.max(90, w * 0.18);
+    const laneRight = isPortrait ? w - 52 : Math.min(w - 90, w * 0.82);
 
-    const startX = isPortrait ? 72 : 135;
-    const finishX = w - (isPortrait ? 85 : 170);
     const raceTarget = Math.max(100, (this.roundsTotal || 5) * 75, ...this.players.map((p) => p.score || 0));
     const shipIcons = { interceptor: "🚀", saucer: "🛸", orbiter: "🛰️", comet: "☄️" };
 
     this.players.forEach((p, idx) => {
       if (p.eliminated) return;
       const laneFrac = this.players.length === 1 ? 0.5 : (idx + 0.5) / this.players.length;
-      const progFrac = Math.min(1, (p.score || 0) / raceTarget);
-      const x = startX + progFrac * Math.max(70, finishX - startX);
-      const y = laneTop + laneFrac * laneH;
+      const altFrac = Math.min(1, (p.score || 0) / raceTarget);
+      const x = laneLeft + laneFrac * Math.max(60, laneRight - laneLeft);
+      const y = botSafe - 16 - altFrac * Math.max(40, climbSpan - 42);
 
       const el = document.createElement("div");
       el.className = "ship-tag lite-tag";
@@ -68,11 +73,11 @@ window.LiteSpaceRenderer = class LiteSpaceRenderer {
       const emote = this.emoteMap.get(p.id) || "";
       const rev = this.revealMap.get(p.id) || null;
       const revCls = rev ? (rev.valid ? (rev.points >= 65 ? "is-rare" : "") : "is-miss") : "";
-      const revText = rev ? (rev.valid ? `${rev.answer} +${rev.points}` : "✕ GAGAL") : "";
+      const revText = rev ? (rev.valid ? `${rev.answer} +${rev.points}` : "✕ TERTINGGAL") : "";
       const meta =
         this.mode === "relay"
           ? "♥".repeat(Math.max(0, p.lives || 0))
-          : `${p.score || 0} LY`;
+          : `${p.score || 0} km`;
       const metaColor = this.mode === "relay" ? "#f43f5e" : "#fbbf24";
 
       el.innerHTML = `

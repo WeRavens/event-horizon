@@ -173,6 +173,7 @@
       timerText.classList.toggle("urgent", isMyActiveTurn && remainSec <= 5);
       urgentVignette.classList.toggle("active", isUrgent);
       window.SpaceEngine.setTension(isMyActiveTurn ? tension : 0);
+      window.SpaceEngine.setRelayProgress(tension);
 
       if (isMyActiveTurn && whole !== lastTickSec && whole > 0 && whole <= 5) {
         lastTickSec = whole;
@@ -833,7 +834,7 @@
     setActiveView("arena");
 
     $("coop-hull-wrap").classList.add("hidden");
-    $("arena-meta").textContent = `SINGULARITY RELAY • ESTAFET #${payload.turnsCompleted + 1}`;
+    $("arena-meta").textContent = `☄️ ASTEROID LOCK • GELOMBANG #${payload.turnsCompleted + 1}`;
     const turnBadge = $("arena-turn-badge");
     turnBadge.textContent = `${t("turnPrefix")}: ${payload.activePlayerName}`;
     turnBadge.classList.remove("hidden");
@@ -875,6 +876,7 @@
   });
 
   socket.on("relay:pass", (ev) => {
+    window.SpaceEngine.triggerLaserDeflect(ev.playerId, ev.tier?.color || "#22d3ee");
     if (ev.playerId !== socket.id) return;
     window.CosmicAudio.warp(ev.points || 60);
     window.SpaceEngine.triggerWarp(ev.playerId, ev.tier?.color || "#22d3ee");
@@ -887,8 +889,8 @@
     window.CosmicAudio.explode();
     window.SpaceEngine.triggerExplosion(ev.playerId);
     const msg = ev.eliminated
-      ? `💀 ${ev.playerName} tersedot Lubang Hitam!`
-      : `💥 Inti Plasma meledak di kapal ${ev.playerName}! Sisa ${ev.livesLeft} ♥`;
+      ? `💀 Perisai ${ev.playerName} hancur terkena meteor!`
+      : `☄️ Meteor menghantam roket ${ev.playerName}! Sisa ${ev.livesLeft} ♥`;
     showToast(msg);
   });
 
@@ -912,7 +914,7 @@
           ? "🛡️ ARMADA BERHASIL LOLOS DARI LUBANG HITAM!"
           : "💥 LAMBUNG HANCUR — TERSERET SINGULARITAS"
         : payload.mode === "relay"
-        ? "🏆 PENYINTAS TERAKHIR SINGULARITY RELAY"
+        ? "🏆 PENYINTAS TERAKHIR ASTEROID LOCK"
         : "🏆 HASIL AKHIR ORBIT CLASSIC";
     $("podium-subtitle").textContent = sub;
 

@@ -235,11 +235,11 @@ html, body {
 .lite-race-bg {
   position: absolute;
   inset: 0;
-  background: #060a14;
+  background: linear-gradient(180deg, #070a1b 0%, #0f172a 55%, #0369a1 100%);
   display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  padding-right: 28px;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 24px;
 }
 
 .lite-finish-planet {
@@ -1045,14 +1045,17 @@ body.engine-lite .modal-card {
 }
 
 .prompt-hud {
+  position: relative;
   width: 100%;
-  max-width: 660px;
-  background: rgba(8, 13, 27, 0.74);
-  border: 1px solid rgba(34, 211, 238, 0.3);
+  max-width: 650px;
+  background: linear-gradient(180deg, rgba(13, 24, 48, 0.84) 0%, rgba(7, 12, 26, 0.68) 100%);
+  border: 1px solid rgba(56, 189, 248, 0.34);
+  border-top: 2px solid var(--cyan);
   backdrop-filter: blur(14px);
-  border-radius: 18px;
-  padding: 13px 18px;
+  border-radius: 14px 14px 20px 20px;
+  padding: 11px 18px 10px;
   text-align: center;
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.08);
 }
 
 .prompt-top {
@@ -1732,4 +1735,32 @@ body.kb-open .main-stage {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+
+/* Compact ship tags when 5+ players are active (especially on mobile screens) */
+body.crowd-compact .ship-pill {
+  padding: 2px 6px;
+  font-size: 0.62rem;
+  gap: 4px;
+}
+
+body.crowd-compact .ship-name {
+  max-width: 58px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+body.crowd-compact .ship-reveal {
+  padding: 2px 6px;
+  font-size: 0.64rem;
+  max-width: 112px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+body.crowd-compact .ship-typing {
+  font-size: 0.64rem;
+  padding: 2px 6px;
+  max-width: 96px;
 }

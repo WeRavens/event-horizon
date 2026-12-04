@@ -3,7 +3,7 @@
 // Hot-swaps graphics engine seamlessly with clean GPU memory disposal!
 // ============================================================================
 (function () {
-  const ENGINES = ["three", "pixi", "lite"];
+  const ENGINES = ["pixi", "lite"];
   const STYLES = ["nebula", "synthwave", "astral"];
   const STORAGE_KEY = "eh_graphics_engine";
   const STYLE_KEY = "eh_style_preset";
@@ -11,10 +11,8 @@
   function detectDefaultEngine() {
     const saved = localStorage.getItem(STORAGE_KEY);
     if (ENGINES.includes(saved)) return saved;
-    const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
     const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduced) return "lite";
-    return isMobile ? "pixi" : "three";
+    return reduced ? "lite" : "pixi";
   }
 
   let activeMode = detectDefaultEngine();
@@ -108,6 +106,12 @@
     setTension(t) {
       lastTension = t;
       if (renderer) renderer.setTension(t);
+    },
+    setRelayProgress(p) {
+      if (renderer && typeof renderer.setRelayProgress === "function") renderer.setRelayProgress(p);
+    },
+    triggerLaserDeflect(playerId, color) {
+      if (renderer && typeof renderer.triggerLaserDeflect === "function") renderer.triggerLaserDeflect(playerId, color);
     },
     setLiveTyping(playerId, text) {
       if (renderer) renderer.setLiveTyping(playerId, text);

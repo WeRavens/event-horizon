@@ -157,6 +157,31 @@ function shuffle(arr) {
   return out;
 }
 
+const TITLE_STOP_WORDS = new Set([
+  "sebutkan", "nama", "di", "yang", "atau", "dan", "dari", "dalam", "pada",
+  "terkenal", "dunia", "indonesia", "nusantara", "berbagai", "jenis", "macam",
+  "negara", "name", "a", "an", "the", "of", "in", "on", "or", "and", "famous",
+  "world", "popular", "kimia", "hasil", "minuman"
+]);
+
+function extractTopicKeywords(title) {
+  const tokens = normalizeText(title).split(" ").filter((w) => w.length >= 3 && !TITLE_STOP_WORDS.has(w));
+  return new Set(tokens);
+}
+
+function isTopicDuplicate(candSet, seenSets) {
+  if (!candSet.size) return false;
+  for (const prev of seenSets) {
+    let overlap = 0;
+    for (const w of candSet) {
+      if (prev.has(w)) overlap++;
+    }
+    const minLen = Math.min(candSet.size, prev.size);
+    if (minLen > 0 && overlap / minLen >= 0.68) return true;
+  }
+  return false;
+}
+
 function selectCategoriesForRoom(room, countNeeded) {
   const lang = room.settings.lang === "en" ? "en" : "id";
   const all = getAllCategories(lang);
@@ -165,13 +190,17 @@ function selectCategoriesForRoom(room, countNeeded) {
   const selected = [];
   const seenIds = new Set();
   const seenTitles = new Set();
+  const seenKeywordSets = [];
 
   const tryPush = (cat) => {
     if (!cat || seenIds.has(cat.id)) return false;
     const normTitle = normalizeText(cat.title || "");
     if (normTitle && seenTitles.has(normTitle)) return false;
+    const kwSet = extractTopicKeywords(cat.title || "");
+    if (isTopicDuplicate(kwSet, seenKeywordSets)) return false;
     seenIds.add(cat.id);
     if (normTitle) seenTitles.add(normTitle);
+    if (kwSet.size) seenKeywordSets.push(kwSet);
     selected.push(cat);
     return true;
   };
